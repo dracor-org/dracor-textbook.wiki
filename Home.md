@@ -1,1 +1,1 @@
-Welcome to the collaborative workspace for the DraCor Textbook. Here we coordinate chapter development, track decisions, and keep our terminology consistent (e.g. Frontend / Front-End / Front End; Corpus Building / Corpus-building / Corpus-Building; use of DraCor vs. the DraCor).
+Welcome to the collaborative workspace for the DraCor Textbook. Here we coordinate chapter development, track decisions, and keep our terminology consistent.
