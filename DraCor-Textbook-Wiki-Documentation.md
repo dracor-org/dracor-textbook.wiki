@@ -152,7 +152,7 @@ Maintain consistency with these approved spellings:
 - **forTEXT learning units:** [https://fortext.net/routinen/lerneinheiten/netzwerkanalyse-mit-gephi](https://fortext.net/routinen/lerneinheiten/netzwerkanalyse-mit-gephi)
 - **DraCor Notebooks (HU Berlin):** [https://ibi.pages.cms.hu-berlin.de/notebooks/](https://ibi.pages.cms.hu-berlin.de/notebooks/)
 - **CLS Infra reports** – Check for relevant content
-- **QUADRIGA case studies:** [[Shared document link](https://docs.google.com/document/d/12loXprGniBDFADCPuuycSRNEQSECGuCzWtAUWVUTI2I/edit?usp=sharing)](https://docs.google.com/document/d/12loXprGniBDFADCPuuycSRNEQSECGuCzWtAUWVUTI2I/edit?usp=sharing)
+- **QUADRIGA case studies**
 
 ## Collaboration Tools
 
