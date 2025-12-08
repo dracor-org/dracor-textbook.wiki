@@ -1,4 +1,4 @@
-# 
+# Open Educational Resource (OER) Guidelines
 
 ### What Makes This an OER?
 
