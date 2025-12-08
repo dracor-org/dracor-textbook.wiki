@@ -4,7 +4,7 @@
 
 The **DraCor Textbook** is being developed as a curated, pedagogically structured Open Educational Resource (OER) by the DraCorOS team. It is distinct from the community-driven DraCor Notebooks and serves as a comprehensive teaching resource for learning how to work with DraCor's programmable drama corpora.
 
-**Project Timeline:** October 2025 – May/June 2026
+**Project Timeline:** October 2025 – May/June 2026 (First Book) 
 
 **Repository:** [https://github.com/dracor-org/dracor-textbook](https://github.com/dracor-org/dracor-textbook)
 
@@ -51,7 +51,7 @@ The textbook is designed for:
 
 ### Book 2: Case Studies
 
-Advanced applications and research examples
+Advanced applications and research examples --> July-December 2026
 
 ### Content for Future Development
 
