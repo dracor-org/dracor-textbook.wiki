@@ -1,4 +1,4 @@
-# DraCor Textbook Wiki Documentation
+# Main Documentation
 
 ## Project Overview
 
