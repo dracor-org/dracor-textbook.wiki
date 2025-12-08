@@ -160,9 +160,8 @@ Maintain consistency with these approved spellings:
 - **GitHub Wiki:** Editorial guidelines and terminology
 - **GitHub Issues:** Task tracking and discussion
 - **Regular Meetings:** Scheduled for November and ongoing
-- **Mattermost/Mailing List:** Team communication
+- **Mattermost/Mailing List:** Team communication 
 
----
 
 **Last Updated:** December 2025  
 **Maintained by:** DraCorOS Team
