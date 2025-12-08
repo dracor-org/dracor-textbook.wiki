@@ -8,7 +8,7 @@ Maintain consistency with these approved spellings:
 - **DraCor** (without article in most contexts; "the DraCor" when grammatically necessary)
 - **File extensions:** .txt, .json (lowercase with dot)
 
-
+---
 **Last Updated:** December 2025  
 **Maintained by:** DraCorOS Team
 
