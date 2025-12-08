@@ -98,7 +98,7 @@ Maintain consistency with these approved spellings:
 - **DraCor** (without article in most contexts; "the DraCor" when grammatically necessary)
 - **File extensions:** .txt, .json (lowercase with dot)
 
-*Note: A comprehensive terminology list is maintained in the GitHub Wiki under "Editorial Stuff"*
+*Note: A comprehensive terminology list is maintained in the GitHub Wiki under "Guidelines for Authors and Editors"*
 
 ### Citation Style
 
