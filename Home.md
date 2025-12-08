@@ -7,4 +7,4 @@ Here you will find information about the creation and development of "DraCor Tex
 **Last Updated:** December 2025  
 **Maintained by:** DraCorOS Team
 
-For questions or contributions, please open an issue in the [GitHub repository](https://github.com/dracor-org/dracor-textbook)] or contact the chapter authors directly.
+For questions or contributions, please open an issue in the [GitHub repository](https://github.com/dracor-org/dracor-textbook) or contact the chapter authors directly.
