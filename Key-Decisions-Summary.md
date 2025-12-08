@@ -1,0 +1,15 @@
+# Key Decisions Summary
+
+**Decided:**
+- Target audience: No prior programming knowledge required
+- Language: British English, first person plural
+- Chapter structure: Multiple files per chapter, standardized template
+- Format: Jupyter Notebooks preferred over Markdown
+- Learning outcomes: Once per chapter at the beginning
+- License: CC BY 4.0 recommended
+- Citations: Academic article style with BibTeX
+
+**Under Discussion:**
+- Teaching Notes: mandatory or optional per chapter?
+- Glossary automation approach
+- Network analysis depth and placement
