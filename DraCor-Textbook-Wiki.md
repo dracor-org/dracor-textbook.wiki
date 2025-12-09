@@ -153,6 +153,8 @@ Maintain consistency with these approved spellings:
 - **DraCor Notebooks (HU Berlin):** [https://ibi.pages.cms.hu-berlin.de/notebooks/](https://ibi.pages.cms.hu-berlin.de/notebooks/)
 - **CLS Infra reports** – Check for relevant content
 - **QUADRIGA case studies**
+- **Battle of the Plays:** [Network Metrics](https://battle-of-the-plays.github.io/#network-graphs-and-values)
+- **Battle of the Plays:** [Slides by Frank Fisher](https://lehkost.github.io/slides/2025-07-01-battle-of-the-plays/#/3/0/1)
 
 ## Collaboration Tools
 
