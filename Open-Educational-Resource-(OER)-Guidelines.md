@@ -161,10 +161,3 @@ The **Freie Universität Berlin** provides comprehensive support for OER creatio
 2. **Register the textbook** on the FU Berlin OER platform upon completion
 3. **Request workshop** on OER best practices for the team if needed
 4. **Leverage FU resources** for legal compliance and repository hosting
-
----
-
-**Last Updated:** December 2025  
-**Maintained by:** DraCorOS Team
-
-For questions or contributions, please open an issue in the [GitHub repository](https://github.com/dracor-org/dracor-textbook) or contact the chapter authors directly.
