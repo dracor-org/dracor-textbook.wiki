@@ -69,7 +69,7 @@ When using materials from other sources in the textbook:
 **Example:**
 ```
 "Network Graph Visualization" by Maria Schmidt from the DraCor Frontend 
-is licensed under CC BY-SA 4.0.
+is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by/4.0/).
 ```
 
 ## OER Dissemination Platforms
