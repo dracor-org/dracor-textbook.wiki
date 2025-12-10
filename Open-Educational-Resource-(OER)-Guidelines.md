@@ -157,7 +157,7 @@ The **Freie Universität Berlin** provides comprehensive support for OER creatio
 
 ### Recommended Actions
 
-1. **Contact FU Library** for consultation on licensing and publication strategy --> pending
-2. **Register the textbook** on the FU Berlin OER platform upon completion --> pending
-3. **Request workshop** on OER best practices for the team if needed --> Antonio completed a seminar on this topic in December 2025
-4. **Leverage FU resources** for legal compliance and repository hosting --> pending
+1. **Contact FU Library** for consultation on licensing and publication strategy 
+2. **Register the textbook** on the FU Berlin OER platform upon completion 
+3. **Request workshop** on OER best practices for the team if needed 
+4. **Leverage FU resources** for legal compliance and repository hosting 
