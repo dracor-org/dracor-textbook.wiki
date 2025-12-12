@@ -29,7 +29,7 @@ The textbook is designed for:
 - Why use programmable corpora in Computational Literary Studies?
 - Showcases based on existing research (corpus building, network analysis, scalable reading, protagonist analysis)
 
-** Chapter 02.01:** Corpus Building (Julia & Daniil)
+**Chapter 02.01:** Corpus Building (Julia & Daniil)
 - Overview of corpus building in DraCor
 
 **Chapter 02.02:** Text Encoding (Julia & Daniil)
