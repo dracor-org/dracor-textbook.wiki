@@ -29,10 +29,13 @@ The textbook is designed for:
 - Why use programmable corpora in Computational Literary Studies?
 - Showcases based on existing research (corpus building, network analysis, scalable reading, protagonist analysis)
 
-**Chapter 02:** Text Encoding *(Julia + Daniil)*
-- TEI encoding
-- EZdrama
-- How texts are prepared for DraCor
+** Chapter 02.01:** Corpus Building (Julia & Daniil)
+- Overview of corpus building in DraCor
+
+**Chapter 02.02:** Text Encoding (Julia & Daniil)
+- Introduction to XML/TEI
+- Encoding texts for DraCor
+- Various methods of supporting and automating the encoding process
 
 **Chapter 03:** Front-End *(Antonio)*
 - Navigation through DraCor's web interface
