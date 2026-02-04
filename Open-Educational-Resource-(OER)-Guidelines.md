@@ -22,7 +22,7 @@ This licence:
 - Allows modifications
 - Allows redistribution
 - Is the most open standard licence
-- Maximizes reusability and impact
+- Maximises reusability and impact
 
 **Licence Statement Template:**
 ```
