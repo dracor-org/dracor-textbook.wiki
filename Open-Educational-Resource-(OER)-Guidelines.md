@@ -2,7 +2,7 @@
 
 ### What Makes This an OER?
 
-Following UNESCO's definition, OER are "educational materials of any kind and in any medium that are under an open license." The DraCor Textbook will embody the **5-R Freedoms**:
+Following UNESCO's definition, OER are "educational materials of any kind and in any medium that are under an open licence." The DraCor Textbook will embody the **5-R Freedoms**:
 
 - **Retain** – Keep and control copies
 - **Reuse** – Use in various contexts
@@ -14,19 +14,19 @@ Following UNESCO's definition, OER are "educational materials of any kind and in
 
 Based on OER best practices and the FU Berlin OER guidelines:
 
-**Recommended License: CC BY 4.0**
+**Recommended Licence: CC BY 4.0**
 
-This license:
+This licence:
 - Requires attribution (BY)
 - Allows commercial use
 - Allows modifications
 - Allows redistribution
-- Is the most open standard license
+- Is the most open standard licence
 - Maximizes reusability and impact
 
-**License Statement Template:**
+**Licence Statement Template:**
 ```
-This work is licensed under CC BY 4.0. To view a copy of this license, 
+This work is licensed under CC BY 4.0. To view a copy of this licence, 
 visit https://creativecommons.org/licenses/by/4.0/
 
 Suggested citation: [Chapter Title] from the DraCor Textbook by [Author Names] 
@@ -39,7 +39,7 @@ To ensure discoverability and proper attribution, include:
 
 - **Title:** DraCor Textbook
 - **Authors:** [List all contributors with roles]
-- **License:** CC BY 4.0
+- **Licence:** CC BY 4.0
 - **Language:** English (British)
 - **Subject:** Digital Humanities, Computational Literary Studies, Drama Analysis
 - **Resource Type:** Textbook, Interactive Tutorial
@@ -54,16 +54,16 @@ To ensure discoverability and proper attribution, include:
 When using materials from other sources in the textbook:
 
 1. **Avoid non-CC-licensed materials** when possible
-2. **Respect all license restrictions** (attribution, ShareAlike, NonCommercial, NoDerivatives)
+2. **Respect all licence restrictions** (attribution, ShareAlike, NonCommercial, NoDerivatives)
 3. **Provide clear attribution** with spatial proximity to the content:
    - Title (with link to original)
    - Author (with link to profile/source)
-   - License (with link to license deed)
+   - Licence (with link to license deed)
 4. **Use the TULLU format** for comprehensive attribution:
    - **T**itle
    - **U**rl/Source
    - **L**icense
-   - **L**ocation (where to find the license)
+   - **L**ocation (where to find the licence)
    - **U**rheber/Author
 
 **Example:**
@@ -106,7 +106,7 @@ is licensed under CC BY-SA 4.0.
 
 10. **Open Michigan (University of Michigan)** – [https://open.umich.edu/](https://open.umich.edu/)
 
-### Specialized Digital Humanities Platforms
+### Specialised Digital Humanities Platforms
 
 11. **DARIAH Campus** – Specifically for DH teaching materials
     - Recommended for adapted tutorial versions
@@ -123,7 +123,7 @@ is licensed under CC BY-SA 4.0.
 
 ### Video Platforms
 
-16. **YouTube** – With Creative Commons license filter enabled
+16. **YouTube** – With Creative Commons licence filter enabled
 
 ## FU Berlin OER Support Services
 
@@ -143,7 +143,7 @@ The **Freie Universität Berlin** provides comprehensive support for OER creatio
    - Best practices for open educational resources
 
 2. **Consultation Services**
-   - License selection advice
+   - Licence selection advice
    - Attribution and copyright compliance
    - Repository and platform recommendations
 
