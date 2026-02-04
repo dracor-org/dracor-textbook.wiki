@@ -66,7 +66,7 @@ The following topics are marked for later optional inclusion:
 
 ## Chapter Template Structure
 
-Each chapter follows this standardized format:
+Each chapter follows this standardised format:
 
 1. **Teaser** – Brief introduction to capture interest
 2. **Requirements and Competences** – Technical and personal prerequisites
@@ -80,7 +80,7 @@ Each chapter follows this standardized format:
 
 ### Chapter Implementation
 
-- **One chapter = multiple files** for better organization
+- **One chapter = multiple files** for better organisation
 - **Learning outcomes** appear once at the beginning of each chapter (as a bridge between teaser and theoretical background)
 - **Prefer Jupyter Notebooks** over plain Markdown where possible
 - **References** managed via BibTeX file
@@ -91,7 +91,7 @@ Each chapter follows this standardized format:
 
 - **Language:** British English
 - **Voice:** First person plural ("we will...")
-- **Capitalization:** Follow standard title capitalization rules (use [https://capitalizemytitle.com/](https://capitalizemytitle.com/) for reference)
+- **Capitalisation:** Follow standard title capitalisation rules (use [https://capitalizemytitle.com/](https://capitalizemytitle.com/) for reference)
 
 ### Terminology Conventions
 
@@ -117,22 +117,22 @@ Maintain consistency with these approved spellings:
 ### Phase 1 – October 2025: Scoping & Structure
 - Define curriculum arc
 - Select ~4 existing DraCor Notebooks to refactor into chapters
-- Finalize chapter structure
+- Finalise chapter structure
 
 ### Phase 2 – November–March 2026: Refactoring
 - Convert selected notebooks into textbook chapters
-- Standardize structure across all chapters
-- Simplify code and harmonize visualization style
+- Standardise structure across all chapters
+- Simplify code and harmonise visualisation style
 - Add pedagogical framing
 - Ensure progression from beginner to advanced
 
 ### Phase 3 – April-May 2026: Consolidation & Internal Review
-- Harmonize formatting, terminology, and figures
+- Harmonise formatting, terminology, and figures
 - Add navigation aids (cross-references, index, glossary)
 - Conduct internal peer review within DraCorOS team
 
 ### Phase 4 – June 2026: Release Candidate & Feedback
-- Finalize draft textbook online (GitHub Pages)
+- Finalise draft textbook online (GitHub Pages)
 - Archive release on Zenodo with DOI
 - Circulate for external feedback
 - Prepare for workshop/classroom presentation
@@ -140,7 +140,7 @@ Maintain consistency with these approved spellings:
 ## Deliverables
 
 1. **Jupyter Book site** with curated, pedagogically structured chapters
-2. **Standardized chapter template** for future additions
+2. **Standardised chapter template** for future additions
 3. **Refactored showcase chapters** from existing notebooks
 4. **DOI-backed, citable version** archived on Zenodo (v1.0, with versioning for future updates)
 5. **Adapted tutorials** for DARIAH Campus/SSH Marketplace *(optional)*
