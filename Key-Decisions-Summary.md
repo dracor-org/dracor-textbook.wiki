@@ -6,7 +6,7 @@
 - Chapter structure: Multiple files per chapter, standardized template
 - Format: Jupyter Notebooks preferred over Markdown
 - Learning outcomes: Once per chapter at the beginning
-- License: CC BY 4.0 recommended (link to licence agreement must be included in the citation)
+- Licence: CC BY 4.0 recommended (link to licence agreement must be included in the citation)
 - Citations: Academic article style with BibTeX
 
 **Under Discussion:**
