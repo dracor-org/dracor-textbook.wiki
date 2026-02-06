@@ -158,7 +158,7 @@ Maintain consistency with these approved spellings:
 - **forTEXT learning units:** [https://fortext.net/routinen/lerneinheiten/netzwerkanalyse-mit-gephi](https://fortext.net/routinen/lerneinheiten/netzwerkanalyse-mit-gephi)
 - **DraCor Notebooks (HU Berlin):** [https://ibi.pages.cms.hu-berlin.de/notebooks/](https://ibi.pages.cms.hu-berlin.de/notebooks/)
 - **CLS Infra reports** – Check for relevant content
-- **QUADRIGA case studies**
+- **QUADRIGA case studies**: [https://quadriga-dk.github.io/Text-Fallstudie-1/front_page/intro.html](https://quadriga-dk.github.io/Text-Fallstudie-1/front_page/intro.html) 
 - **Battle of the Plays:** [Network Metrics](https://battle-of-the-plays.github.io/#network-graphs-and-values)
 - **Battle of the Plays:** [Slides by Frank Fisher](https://lehkost.github.io/slides/2025-07-01-battle-of-the-plays/#/3/0/1)
 
