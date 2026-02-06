@@ -24,7 +24,7 @@ The textbook is designed for:
 - Target groups
 - Usage scenarios (autodidactic, teaching, DH introductions)
 
-**Chapter 01:** What is DraCor/a Programmable Corpus? *(Peer)*
+**Chapter 01:** What is DraCor as Programmable Corpus? *(Peer)*
 - Corpus hosting and research infrastructure
 - Why use programmable corpora in Computational Literary Studies?
 - Showcases based on existing research (corpus building, network analysis, scalable reading, protagonist analysis)
@@ -40,8 +40,7 @@ The textbook is designed for:
 **Chapter 03:** Front-End *(Antonio)*
 - Navigation through DraCor's web interface
 - Network metrics
-- Tabs and features
-- Speech distribution analysis
+- Tabs
 
 **Chapter 04:** API *(Henny)*
 - Conceptual introduction to APIs
@@ -49,6 +48,7 @@ The textbook is designed for:
 - Making requests with Python/R
 
 **Chapter 05:** (Local) Infrastructure *(Ingo)*
+- Docker
 
 **Closing:** Communicate and Contribute
 
