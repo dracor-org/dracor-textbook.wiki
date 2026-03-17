@@ -80,7 +80,6 @@ Each chapter follows this standardised format:
 
 ### Chapter Implementation
 
-- **One chapter = multiple files** for better organisation
 - **Learning outcomes** appear once at the beginning of each chapter (as a bridge between teaser and theoretical background)
 - **Prefer Jupyter Notebooks** over plain Markdown where possible
 - **References** managed via BibTeX file
