@@ -42,7 +42,7 @@ The textbook is designed for:
 - Network metrics
 - Tabs
 
-**Chapter 04:** API *(Henny)*
+**Chapter 04:** API *(Ingo)*
 - Conceptual introduction to APIs
 - Connection to front-end
 - Making requests with Python/R
