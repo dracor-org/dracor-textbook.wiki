@@ -140,9 +140,8 @@ Maintain consistency with these approved spellings:
 
 1. **Jupyter Book site** with curated, pedagogically structured chapters
 2. **Standardised chapter template** for future additions
-3. **Refactored showcase chapters** from existing notebooks
-4. **DOI-backed, citable version** archived on Zenodo (v1.0, with versioning for future updates)
-5. **Adapted tutorials** for DARIAH Campus/SSH Marketplace *(optional)*
+3. **DOI-backed, citable version** archived on Zenodo (v1.0, with versioning for future updates)
+4. **Adapted tutorials** for DARIAH Campus/SSH Marketplace *(optional)*
 
 ## Glossary Development
 
