@@ -129,12 +129,14 @@ Maintain consistency with these approved spellings:
 - Harmonise formatting, terminology, and figures
 - Add navigation aids (cross-references, index, glossary)
 - Conduct internal peer review within DraCorOS team
+- Check alignment with [FAIR by Design](https://www.skills4eosc.eu/resources/fair-by-design-methodology)
 
 ### Phase 4 – June 2026: Release Candidate & Feedback
 - Finalise draft textbook online (GitHub Pages)
 - Archive release on Zenodo with DOI
 - Circulate for external feedback
 - Prepare for workshop/classroom presentation
+- Add to [SSH Open Marketplace](https://marketplace.sshopencloud.eu/)  
 
 ## Deliverables
 
