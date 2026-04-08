@@ -167,6 +167,6 @@ Maintain consistency with these approved spellings:
 - **GitHub Repository:** Main development platform
 - **GitHub Wiki:** Editorial guidelines and terminology
 - **GitHub Issues:** Task tracking and discussion
-- **Regular Meetings:** Scheduled for November and ongoing
+- **Regular Meetings:** Scheduled for November and ongoing (DraCor Jour Fixe)
 - **Mattermost/Mailing List:** Team communication 
 
