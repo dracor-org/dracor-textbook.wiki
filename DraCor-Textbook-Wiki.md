@@ -176,7 +176,7 @@ Assessment filenames should follow the corresponding chapter filename as closely
 
 ## Development Phases
 
-### Phase 1 – October 2025: scoping & Structure
+### Phase 1 – October 2025: scoping & structure
 - Define curriculum arc
 - Select ~4 existing DraCor Notebooks to refactor into chapters
 - Finalise chapter structure
@@ -188,13 +188,13 @@ Assessment filenames should follow the corresponding chapter filename as closely
 - Add pedagogical framing
 - Ensure progression from beginner to advanced
 
-### Phase 3 – April-May 2026: consolidation & Internal Review
+### Phase 3 – April-May 2026: consolidation & internal Review
 - Harmonise formatting, terminology, and figures
 - Add navigation aids (cross-references, index, glossary)
 - Conduct open editorial review by the DraCor Textbook editors and DraCorOS team
 - Check alignment with [FAIR by Design](https://www.skills4eosc.eu/resources/fair-by-design-methodology)
 
-### Phase 4 – June 2026: release Candidate & Feedback
+### Phase 4 – June 2026: release candidate & feedback
 - Finalise draft textbook online (GitHub Pages)
 - Document authorship, contributor roles, AI use declarations, and review status for each chapter.
 - Archive release on Zenodo with DOI
