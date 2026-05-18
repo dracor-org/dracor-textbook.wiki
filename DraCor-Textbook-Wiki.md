@@ -80,9 +80,9 @@ Each chapter follows this standardised format:
 8. **Further Reading and Resources** – Additional recommendations not necessarily cited in the chapter
 9. **Glossary Entries** – Key terms introduced in the chapter
 10. **Next Steps** – Suggestions for continuing with related chapters, methods, or tasks
-11. **References** – Works cited in the chapter
-12. **AI Use Declaration** – Transparent statement on whether and how AI tools were used
-13. **Author Contributions** – Contributor roles according to the CRediT taxonomy
+11. **AI Use Declaration** – Transparent statement on whether and how AI tools were used
+12. **Author Contributions** – Contributor roles according to the CRediT taxonomy
+13. **References** – Works cited in the chapter
 
 ### Chapter Implementation
 
@@ -101,7 +101,7 @@ Author contributions should be documented according to the Contributor Roles Tax
 
 Chapters should also include a transparent declaration of AI use. Authors may use the GAIDeT Declaration Generator as a recommended tool, but other clear and equivalent forms of declaration are also acceptable. The purpose is to document whether and how AI tools contributed to drafting, coding, editing, translation, feedback, or other parts of the chapter.
 
-Both the author contribution statement and the AI use declaration should appear after the References section.
+Both the author contribution statement and the AI use declaration should appear **before** the References section.
 
 ## Review Process
 
