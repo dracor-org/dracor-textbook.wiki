@@ -4,7 +4,9 @@
 
 The **DraCor Textbook** is being developed as a curated, pedagogically structured Open Educational Resource (OER) by the DraCorOS team. It is distinct from the community-driven DraCor Notebooks and serves as a comprehensive teaching resource for learning how to work with DraCor's programmable drama corpora.
 
-**Project Timeline:** October 2025 – May/June 2026 (First Book) 
+Project Timeline: October 2025 – June 2026 for Book 1 release candidate; July–December 2026 for Book 2 / Case Studies and further development.
+
+Case-study publication may continue as a rolling publication model beyond the first release phase.
 
 **Repository:** [https://github.com/dracor-org/dracor-textbook](https://github.com/dracor-org/dracor-textbook)
 
@@ -18,79 +20,123 @@ The textbook is designed for:
 
 ## Content Structure
 
-### Book 1: Core Content
+### Book 1: core content
 
 **Preface**
 - Target groups
 - Usage scenarios (autodidactic, teaching, DH introductions)
 
-**Chapter 01:** What is DraCor as Programmable Corpus? *(Peer)*
+**Chapter 01.** What is DraCor as Programmable Corpus? *(Peer)*
 - Corpus hosting and research infrastructure
 - Why use programmable corpora in Computational Literary Studies?
 - Showcases based on existing research (corpus building, network analysis, scalable reading, protagonist analysis)
 
-**Chapter 02.01:** Corpus Building (Julia & Daniil)
+**Chapter 02.01.** Corpus Building (Julia & Daniil)
 - Overview of corpus building in DraCor
 
-**Chapter 02.02:** Text Encoding (Julia & Daniil)
+**Chapter 02.02.** Text Encoding (Julia & Daniil)
 - Introduction to XML/TEI
 - Encoding texts for DraCor
 - Various methods of supporting and automating the encoding process
 
-**Chapter 03:** Front-End *(Antonio)*
+**Chapter 03.** Front-End *(Antonio)*
 - Navigation through DraCor's web interface
 - Network metrics
 - Tabs
 
-**Chapter 04:** API *(Ingo)*
+**Chapter 04.** API *(Ingo)*
 - Conceptual introduction to APIs
 - Connection to front-end
 - Making requests with Python/R
 
-**Chapter 05:** (Local) Infrastructure *(Ingo)*
+**Chapter 05.** Infrastructure *(Ingo)*
 - Docker
 
 **Closing:** Communicate and Contribute
 
-### Book 2: Case Studies
+### Book 2: case studies
 
-Advanced applications and research examples --> July-December 2026
+Advanced applications and research examples, developed through an open call for case studies. Depending on the editorial decision, case studies may be published either in a fixed second phase or as a rolling publication model throughout 2026.
 
 ### Content for Future Development
 
 The following topics are marked for later optional inclusion:
-- Hosting your own DraCor
-- Community interaction (GitHub, commits, issues, mailing list, Mattermost)
-- Contributing to DraCor
-- Including DraCor in teaching
+- hosting your own DraCor
+- community interaction (GitHub, commits, issues, mailing list, Mattermost)
+- contributing to DraCor
+- including DraCor in teaching
 
 ## Chapter Template Structure
 
 Each chapter follows this standardised format:
 
-1. **Teaser** – Brief introduction to capture interest
-2. **Requirements and Competences** – Technical and personal prerequisites
-3. **Learning Outcomes** – What learners will achieve (fine-grained, then aggregated)
+1. **Overview** – Brief introduction to the topic, research context, and learning relevance of the chapter
+2. **Requirements and Competences** – Technical and conceptual prerequisites
+3. **Learning Outcomes** – What learners will be able to understand or do after completing the chapter
 4. **Theoretical Background** – Conceptual foundation
 5. **Practical Examples** – Hands-on demonstrations
-6. **Exercises** – With assessment options
-7. **Teaching Notes** *(optional)*
-8. **Further Reading and Resources** *(optional)*
-9. **Glossary entries** – Key terms introduced in the chapter
+6. **Exercises** – Practice tasks and self-assessment options
+7. **Teaching Notes** – Guidance for lecturers and instructors
+8. **Further Reading and Resources** – Additional recommendations not necessarily cited in the chapter
+9. **Glossary Entries** – Key terms introduced in the chapter
+10. **Next Steps** – Suggestions for continuing with related chapters, methods, or tasks
+11. **References** – Works cited in the chapter
+12. **AI Use Declaration** – Transparent statement on whether and how AI tools were used
+13. **Author Contributions** – Contributor roles according to the CRediT taxonomy
 
 ### Chapter Implementation
 
 - **Learning outcomes** appear once at the beginning of each chapter (as a bridge between teaser and theoretical background)
 - **Prefer Jupyter Notebooks** over plain Markdown where possible
-- **References** managed via BibTeX file
+- **References** are managed via `references.bib`.
+- The bibliography of each chapter should show only works cited in that chapter.
+- Citation keys should be generated consistently, using the Better BibTeX pattern agreed in the editorial guidelines.
+- Duplicate citation keys should be checked and resolved manually.
+
+## Authorship and AI Use
+
+The DraCor Textbook follows transparent authorship and contribution practices.
+
+Author contributions should be documented according to the Contributor Roles Taxonomy (CRediT). This allows chapters to acknowledge different types of work, including writing, review, code, data preparation, conceptualisation, and editorial work.
+
+Chapters should also include a transparent declaration of AI use. Authors may use the GAIDeT Declaration Generator as a recommended tool, but other clear and equivalent forms of declaration are also acceptable. The purpose is to document whether and how AI tools contributed to drafting, coding, editing, translation, feedback, or other parts of the chapter.
+
+Both the author contribution statement and the AI use declaration should appear after the References section.
+
+## Review Process
+
+The DraCor Textbook uses an open editorial review model. Reviews are not blind by default, since the textbook is developed as an open educational resource and collaborative community project.
+
+The review process may involve different groups:
+
+- **DraCorOS team:** Antonio Rojas Castro, Ingo Börner, Frank Fischer, Peer Trilcke
+- **DraCor Textbook editorial team:** Antonio Rojas Castro, Ingo Börner, Frank Fischer, Peer Trilcke, Julia Jennifer Beine, Daniil Skorinkin
+- **DraCor Textbook review team:** members of the DraCor community, named in the respective chapters when involved
+
+For the first round of core chapters, review is carried out by the DraCor Textbook editors and the DraCorOS team. For later case studies, the editorial team may invite additional reviewers from the DraCor community where appropriate.
+
+The review template should cover at least the following aspects:
+
+- fit with the scope of the DraCor Textbook
+- practice-oriented and pedagogical value
+- clarity and logical structure of the argument
+- executability of code, exercises, and assessments
+- linguistic quality
+- adherence to the stylesheet and chapter template
 
 ## Editorial Guidelines
 
 ### Language and Style
 
-- **Language:** British English
-- **Voice:** First person plural ("we will...")
-- **Capitalisation:** Follow standard title capitalisation rules (use [https://capitalizemytitle.com/](https://capitalizemytitle.com/) for reference)
+- Use British English
+- Use First person plural ("we will...")
+- Follow standard title capitalisation rules (use [https://capitalizemytitle.com/](https://capitalizemytitle.com/) for reference)
+- Continue after a colon in lower case, unless the following word is a proper name.
+- Do not use the Oxford comma by default; use it only where it improves clarity.
+- Use italics for titles of plays, books, journals, and key terms.
+- Use quotation marks for article and chapter titles.
+- Use bold sparingly, for example for important notes or UI labels.
+- Use “TEI/XML” rather than “XML/TEI”.
 
 ### Terminology Conventions
 
@@ -102,39 +148,62 @@ Maintain consistency with these approved spellings:
 - **corpus building** (lowercase, no hyphen)
 - **DraCor** (without article in most contexts; "the DraCor" when grammatically necessary)
 - **File extensions:** .txt, .json (lowercase with dot)
+- **TEI/XML** rather than XML/TEI
+- **e.g.** and **i.e.** without spaces
+- DraCor corpus names should be written out at first mention, followed by the abbreviation in parentheses where relevant. The abbreviation may then be used afterwards.
+- Use typographic quotation marks and apostrophes in prose: “...” and DraCor’s. Use straight quotation marks and apostrophes in code.
+- Use a spaced en dash for parenthetical dashes: text – text. Use sparingly.
 
 *Note: A comprehensive terminology list is maintained in the GitHub Wiki under "Guidelines for Authors and Editors"*
 
 ### Citation Style
 
-- Cite sources as you would in academic articles
-- Use BibTeX for reference management
-- Include a bibliography in each chapter
+- Use author-date citations in the text.
+- Use footnotes only for additional explanations, not for regular bibliographic references.
+- Use BibTeX for reference management.
+- Each chapter should include only the references cited in that chapter.
+- “References” and “Further Reading” are separate sections: “References” contains cited works; “Further Reading” contains additional recommendations.
+- Use the following code afer updating the file "references.bib": 
+
+``````{bibliography}
+:filter: docname in docnames
+```
+
+### Numbering and File Naming
+
+Chapter filenames use two-digit numbering, for example `03-front-end-navigating-dracor`.
+
+In prose, chapter references use regular numbering, for example “Chapter 3” rather than “Chapter 03”.
+
+Cross-references should include the chapter number and title where helpful, for example: “see Chapter 3, ‘Front-End: Navigating DraCor’”.
+
+Assessment filenames should follow the corresponding chapter filename as closely as possible and use a consistent suffix, for example `03-front-end-navigating-dracor-assessment.md`.
 
 ## Development Phases
 
-### Phase 1 – October 2025: Scoping & Structure
+### Phase 1 – October 2025: scoping & Structure
 - Define curriculum arc
 - Select ~4 existing DraCor Notebooks to refactor into chapters
 - Finalise chapter structure
 
-### Phase 2 – November–March 2026: Refactoring
+### Phase 2 – November–March 2026: refactoring
 - Convert selected notebooks into textbook chapters
 - Standardise structure across all chapters
 - Simplify code and harmonise visualisation style
 - Add pedagogical framing
 - Ensure progression from beginner to advanced
 
-### Phase 3 – April-May 2026: Consolidation & Internal Review
+### Phase 3 – April-May 2026: consolidation & Internal Review
 - Harmonise formatting, terminology, and figures
 - Add navigation aids (cross-references, index, glossary)
-- Conduct internal peer review within DraCorOS team
+- Conduct open editorial review by the DraCor Textbook editors and DraCorOS team
 - Check alignment with [FAIR by Design](https://www.skills4eosc.eu/resources/fair-by-design-methodology)
 
-### Phase 4 – June 2026: Release Candidate & Feedback
+### Phase 4 – June 2026: release Candidate & Feedback
 - Finalise draft textbook online (GitHub Pages)
+- Document authorship, contributor roles, AI use declarations, and review status for each chapter.
 - Archive release on Zenodo with DOI
-- Circulate for external feedback
+- Circulate for external feedback and, where appropriate, invite reviewers from the DraCor community
 - Prepare for workshop/classroom presentation
 - Add to [SSH Open Marketplace](https://marketplace.sshopencloud.eu/)  
 
@@ -164,9 +233,9 @@ Maintain consistency with these approved spellings:
 
 ## Collaboration Tools
 
-- **GitHub Repository:** Main development platform
-- **GitHub Wiki:** Editorial guidelines and terminology
-- **GitHub Issues:** Task tracking and discussion
-- **Regular Meetings:** Scheduled for November and ongoing (DraCor Jour Fixe)
-- **Mattermost/Mailing List:** Team communication 
+- **GitHub Repository:** main development platform
+- **GitHub Wiki:** editorial guidelines and terminology
+- **GitHub Issues:** task tracking and discussion
+- **Regular Meetings:** scheduled for November and ongoing (DraCor Jour Fixe)
+- **Mattermost/Mailing List:** team communication 
 
