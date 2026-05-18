@@ -1,11 +1,33 @@
-# Guidelines for Authors and Editors
+These guidelines define the main editorial, stylistic, and technical conventions for the DraCor Textbook. They are intended for chapter authors, editors, reviewers, and contributors.
+
+## Language and Style
+
+- Use **British English**.
+- Write in a clear, accessible, and pedagogical style.
+- Prefer short and direct sentences.
+- Use first person plural where appropriate, for example: “we will now inspect the corpus”.
+- Avoid overly technical explanations unless they are necessary for the learning goal.
+- Explain technical terms when they first appear.
+- Use **Digital Humanities** with capital letters when referring to the field.
+- Continue after a colon in lower case, unless the following word is a proper name.
+- Do not use the Oxford comma by default. Use it only when it improves clarity.
 
 ## Terminology Conventions
 
 Maintain consistency with these approved spellings:
-- **front-end** (lowercase, with hyphen)
-- **(to) license** (verb) 
-- **the licence** (noun)
-- **corpus building** (lowercase, no hyphen)
-- **DraCor** (without article in most contexts; "the DraCor" when grammatically necessary)
-- **File extensions:** .txt, .json (lowercase with dot)
+
+- **front-end**: lower case, with hyphen
+- **(to) license**: verb
+- **the licence**: noun
+- **corpus building**: lower case, no hyphen
+- **DraCor**: without article in most contexts; use “the DraCor” only when grammatically necessary
+- **TEI/XML**: preferred over XML/TEI
+- **File extensions**: `.txt`, `.json`, `.xml`, `.csv`, `.ipynb` in lower case and with a dot
+- **e.g.** and **i.e.**: without spaces between letters
+- **GitHub**, **Jupyter Book**, **Jupyter Notebook**, **Python**, **R**, **API**, **OER**, **FAIR**
+
+DraCor corpus names should be written out at first mention, followed by the abbreviation where relevant. The abbreviation may then be used afterwards.
+
+Example:
+
+> The German Drama Corpus (GerDraCor) contains German-language plays. In GerDraCor, each play has a stable play ID.
