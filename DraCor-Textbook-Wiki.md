@@ -163,11 +163,6 @@ Maintain consistency with these approved spellings:
 - Use BibTeX for reference management.
 - Each chapter should include only the references cited in that chapter.
 - “References” and “Further Reading” are separate sections: “References” contains cited works; “Further Reading” contains additional recommendations.
-- Use the following code afer updating the file "references.bib": 
-
-``````{bibliography}
-:filter: docname in docnames
-```
 
 ### Numbering and File Naming
 
