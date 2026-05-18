@@ -9,6 +9,7 @@ These guidelines define the main editorial, stylistic, and technical conventions
 - Avoid overly technical explanations unless they are necessary for the learning goal.
 - Explain technical terms when they first appear.
 - Use **Digital Humanities** with capital letters when referring to the field.
+- Use capital letters when referring to disciplines (Literary Studies, Theater Studies)
 - Continue after a colon in lower case, unless the following word is a proper name.
 - Do not use the Oxford comma by default. Use it only when it improves clarity.
 
