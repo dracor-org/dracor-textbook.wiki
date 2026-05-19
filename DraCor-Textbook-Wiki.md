@@ -86,7 +86,7 @@ Each chapter follows this standardised format:
 
 ### Chapter Implementation
 
-- **Learning outcomes** appear once at the beginning of each chapter (as a bridge between teaser and theoretical background)
+- **Learning outcomes** appear once at the beginning of each chapter (as a bridge between overview and theoretical background)
 - **Prefer Jupyter Notebooks** over plain Markdown where possible
 - **References** are managed via `references.bib`.
 - The bibliography of each chapter should show only works cited in that chapter.
