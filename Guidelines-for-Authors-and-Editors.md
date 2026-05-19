@@ -13,7 +13,7 @@ These guidelines define the main editorial, stylistic, and technical conventions
 - Use the saxon genitive for humans, animals, institutions or in certain time expressions. Do not use the saxon genitive for objects. Thus, it is “the design of DraCor”, not “DraCor’s design”.
 - Continue after a colon in lower case, unless the following word is a proper name.
 - Do not use the Oxford comma by default. Use it only when it improves clarity.
-- In Jupyter Book / MyST, figure captions should be written inside the `{figure}` directive, after the options block, not as a `caption:` field. Each figure should include meaningful alt text and a concise caption explaining what the image shows.
+- Figure captions should be written inside the `{figure}` directive, after the options block, not as a `caption:` field. Each figure should include meaningful alt text and a concise caption explaining what the image shows.
 
 ## Terminology Conventions
 
