@@ -2,14 +2,14 @@ These guidelines define the main editorial, stylistic, and technical conventions
 
 ## Language and Style
 
-- Use **British English**.
+- Use British English.
 - Write in a clear, accessible, and pedagogical style.
 - Prefer short and direct sentences.
 - Use first person plural where appropriate, for example: “we will now inspect the corpus”.
 - Avoid overly technical explanations unless they are necessary for the learning goal.
 - Explain technical terms when they first appear.
-- Use **Digital Humanities** with capital letters when referring to the field.
-- Use capital letters when referring to disciplines (Literary Studies, Theater Studies)
+- Use Digital Humanities with capital letters when referring to the field.
+- Use capital letters when referring to disciplines (Literary Studies, Theater Studies, etc.)
 - Continue after a colon in lower case, unless the following word is a proper name.
 - Do not use the Oxford comma by default. Use it only when it improves clarity.
 
@@ -26,8 +26,7 @@ Maintain consistency with these approved spellings:
 - **File extensions**: `.txt`, `.json`, `.xml`, `.csv`, `.ipynb` in lower case and with a dot
 - **e.g.** and **i.e.**: without spaces between letters
 - **GitHub**, **Jupyter Book**, **Jupyter Notebook**, **Python**, **R**, **API**, **OER**, **FAIR**
-
-DraCor corpus names should be written out at first mention, followed by the abbreviation where relevant. The abbreviation may then be used afterwards.
+- DraCor corpus names should be written out at first mention, followed by the abbreviation where relevant. The abbreviation may then be used afterwards.
 
 Example:
 
