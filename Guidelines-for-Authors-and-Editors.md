@@ -10,6 +10,7 @@ These guidelines define the main editorial, stylistic, and technical conventions
 - Explain technical terms when they first appear.
 - Use Digital Humanities with capital letters when referring to the field.
 - Use capital letters when referring to disciplines (Literary Studies, Theater Studies, etc.)
+- Use the saxon genitive for humans, animals, institutions or in certain time expressions. Do not use the saxon genitive for objects. Thus, it is “the design of DraCor”, not “DraCor’s design”.
 - Continue after a colon in lower case, unless the following word is a proper name.
 - Do not use the Oxford comma by default. Use it only when it improves clarity.
 
