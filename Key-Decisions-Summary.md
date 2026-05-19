@@ -1,4 +1,4 @@
-This page records the main editorial, organisational, and technical decisions for the DraCor Textbook. Detailed implementation rules are documented in the Guidelines for Authors and Editors.
+This page records the main editorial, organisational and technical decisions for the DraCor Textbook. Detailed implementation rules are documented in the Guidelines for Authors and Editors.
 
 ## Decided
 
