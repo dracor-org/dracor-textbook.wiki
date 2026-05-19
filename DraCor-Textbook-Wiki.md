@@ -175,6 +175,34 @@ Cross-references should include the chapter number and title where helpful, for 
 
 Assessment filenames should follow the corresponding chapter filename as closely as possible and use a consistent suffix, for example `03-front-end-navigating-dracor-assessment.md`.
 
+### Images, Figures and Screenshots
+
+Figures should include meaningful alt text and captions.
+
+In Jupyter Book / MyST, the caption of a figure should be written inside the figure directive, after the options block. Do not use `caption:` inside the YAML/options block, because it may not be rendered.
+
+Use this format:
+
+```{figure} ../images/chapter-folder/example-image.png
+---
+alt: "Short description of the image."
+width: 100%
+---
+Caption text. Explain briefly what the figure shows and why it is relevant.
+```
+
+Avoid this format:
+
+```{figure} ../images/chapter-folder/example-image.png
+---
+alt: "Short description of the image."
+caption: "Caption text."
+width: 100%
+---
+```
+
+Captions should be concise, descriptive and useful for readers. Screenshots should be updated when the interface changes substantially.
+
 ## Development Phases
 
 ### Phase 1 – October 2025: scoping & structure
