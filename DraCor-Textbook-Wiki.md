@@ -135,6 +135,7 @@ The review template should cover at least the following aspects:
 - Do not use the Oxford comma by default; use it only where it improves clarity.
 - Use italics for titles of plays, books, journals, and key terms.
 - Use quotation marks for article and chapter titles.
+- Use the saxon genitive for humans, animals, institutions or in certain time expressions. Do not use the saxon genitive for objects. Thus, it is “the design of DraCor”, not “DraCor’s design”.
 - Use bold sparingly, for example for important notes or UI labels.
 - Use “TEI/XML” rather than “XML/TEI”.
 
