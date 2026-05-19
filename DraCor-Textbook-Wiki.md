@@ -221,6 +221,7 @@ Assessment filenames should follow the corresponding chapter filename as closely
 - **QUADRIGA case studies**: [https://quadriga-dk.github.io/Text-Fallstudie-1/front_page/intro.html](https://quadriga-dk.github.io/Text-Fallstudie-1/front_page/intro.html) 
 - **DraCor Notebooks (HU Berlin):** [https://ibi.pages.cms.hu-berlin.de/notebooks/](https://ibi.pages.cms.hu-berlin.de/notebooks/)
 - **CLS Infra reports** – Check for relevant content
+- Beine, J. (2025). "Chapter 13 How to Figure out a Schemer: Tracing Types of Roman Comedy in Classical Receptions through Digital Methods". In Transnational Encounters in Early Modern Drama, 1450–1750. Leiden, The Netherlands: Brill. https://doi.org/10.1163/9789004724280_015
 - **forTEXT learning units:** [https://fortext.net/routinen/lerneinheiten/netzwerkanalyse-mit-gephi](https://fortext.net/routinen/lerneinheiten/netzwerkanalyse-mit-gephi)
 - **Melanie Walsh's *Intro to Cultural Analytics*:** [https://melaniewalsh.github.io/Intro-Cultural-Analytics/welcome.html](https://melaniewalsh.github.io/Intro-Cultural-Analytics/welcome.html)
 - **Battle of the Plays:** [Network Metrics](https://battle-of-the-plays.github.io/#network-graphs-and-values)
