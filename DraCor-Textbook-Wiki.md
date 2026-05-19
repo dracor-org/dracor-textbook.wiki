@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-The **DraCor Textbook** is being developed as a curated, pedagogically structured Open Educational Resource (OER) by the DraCorOS team. It is distinct from the community-driven DraCor Notebooks and serves as a comprehensive teaching resource for learning how to work with DraCor's programmable drama corpora.
+The **DraCor Textbook** is being developed as a curated, pedagogically structured Open Educational Resource (OER) by the DraCorOS team. It is distinct from the community-driven DraCor Notebooks and serves as a comprehensive teaching resource for learning how to work with DraCor programmable drama corpora.
 
 Project Timeline: October 2025 – June 2026 for Book 1 release candidate; July–December 2026 for Book 2 / Case Studies and further development.
 
@@ -26,30 +26,30 @@ The textbook is designed for:
 - Target groups
 - Usage scenarios (autodidactic, teaching, DH introductions)
 
-**Chapter 01.** What is DraCor as Programmable Corpus? *(Peer)*
+**Chapter 1.** What is DraCor as Programmable Corpus? *(Peer)*
 - Corpus hosting and research infrastructure
 - Why use programmable corpora in Computational Literary Studies?
 - Showcases based on existing research (corpus building, network analysis, scalable reading, protagonist analysis)
 
-**Chapter 02.01.** Corpus Building (Julia & Daniil)
+**Chapter 2.1.** Corpus Building *(Julia & Daniil)*
 - Overview of corpus building in DraCor
 
-**Chapter 02.02.** Text Encoding (Julia & Daniil)
+**Chapter 2.2.** Text Encoding *(Julia & Daniil)*
 - Introduction to XML/TEI
 - Encoding texts for DraCor
 - Various methods of supporting and automating the encoding process
 
-**Chapter 03.** Front-End *(Antonio)*
-- Navigation through DraCor's web interface
+**Chapter 3.** Front-End *(Antonio)*
+- Navigation through web interface
 - Network metrics
 - Tabs
 
-**Chapter 04.** API *(Ingo)*
+**Chapter 4.** API *(Ingo)*
 - Conceptual introduction to APIs
 - Connection to front-end
 - Making requests with Python/R
 
-**Chapter 05.** Infrastructure *(Ingo)*
+**Chapter 5.** Infrastructure *(Ingo)*
 - Docker
 
 **Closing:** Communicate and Contribute
@@ -129,13 +129,13 @@ The review template should cover at least the following aspects:
 ### Language and Style
 
 - Use British English
-- Use First person plural ("we will...")
+- Use first person plural where appropriate, for example “we will”.
 - Follow standard title capitalisation rules (use [https://capitalizemytitle.com/](https://capitalizemytitle.com/) for reference)
 - Continue after a colon in lower case, unless the following word is a proper name.
 - Do not use the Oxford comma by default; use it only where it improves clarity.
 - Use italics for titles of plays, books, journals, and key terms.
 - Use quotation marks for article and chapter titles.
-- Use the saxon genitive for humans, animals, institutions or in certain time expressions. Do not use the saxon genitive for objects. Thus, it is “the design of DraCor”, not “DraCor’s design”.
+- Use the Saxon genitive for humans, animals, institutions or in certain time expressions. Do not use the saxon genitive for objects. Thus, it is “the design of DraCor”, not “DraCor’s design”.
 - Use bold sparingly, for example for important notes or UI labels.
 - Use “TEI/XML” rather than “XML/TEI”.
 
@@ -152,7 +152,7 @@ Maintain consistency with these approved spellings:
 - **TEI/XML** rather than XML/TEI
 - **e.g.** and **i.e.** without spaces
 - DraCor corpus names should be written out at first mention, followed by the abbreviation in parentheses where relevant. The abbreviation may then be used afterwards.
-- Use typographic quotation marks and apostrophes in prose: “...” and DraCor’s. Use straight quotation marks and apostrophes in code.
+- Use typographic quotation marks and apostrophes in prose: “...”. Use straight quotation marks and apostrophes in code.
 - Use a spaced en dash for parenthetical dashes: text – text. Use sparingly.
 
 *Note: A comprehensive terminology list is maintained in the GitHub Wiki under "Guidelines for Authors and Editors"*
@@ -163,7 +163,7 @@ Maintain consistency with these approved spellings:
 - Use footnotes only for additional explanations, not for regular bibliographic references.
 - Use BibTeX for reference management.
 - Each chapter should include only the references cited in that chapter.
-- “References” and “Further Reading” are separate sections: “References” contains cited works; “Further Reading” contains additional recommendations.
+- “References” and “Further Reading and Resources” are separate sections: “References” contains cited works; “Further Reading and Resources” contains additional recommendations.
 
 ### Numbering and File Naming
 
@@ -189,7 +189,7 @@ Assessment filenames should follow the corresponding chapter filename as closely
 - Add pedagogical framing
 - Ensure progression from beginner to advanced
 
-### Phase 3 – April-May 2026: consolidation & internal Review
+### Phase 3 – April-May 2026: consolidation and internal review
 - Harmonise formatting, terminology, and figures
 - Add navigation aids (cross-references, index, glossary)
 - Conduct open editorial review by the DraCor Textbook editors and DraCorOS team
