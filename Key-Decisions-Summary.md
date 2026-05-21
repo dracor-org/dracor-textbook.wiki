@@ -47,7 +47,7 @@ This page records the main editorial, organisational and technical decisions for
 
 - Jupyter Notebooks are preferred where executable code is useful.
 - Markdown may be used where no executable code is needed.
-- References are managed with BibTeX.
+- References are managed with [BibTeX](https://retorque.re/zotero-better-bibtex/citing/index.html).
 - Each chapter bibliography should show only works cited in that chapter.
 - Chapter filenames use two-digit numbering.
 - In prose, use regular chapter numbering, for example “Chapter 3”.

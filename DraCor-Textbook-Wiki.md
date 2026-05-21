@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-The **DraCor Textbook** is being developed as a curated, pedagogically structured Open Educational Resource (OER) by the DraCorOS team. It is distinct from the community-driven DraCor Notebooks and serves as a comprehensive teaching resource for learning how to work with DraCor programmable drama corpora.
+The **DraCor Textbook** is being developed as a curated, pedagogically structured Open Educational Resource (OER) by the DraCorOS and DraCor Textbook editorial team. It is distinct from the community-driven DraCor Notebooks and serves as a comprehensive teaching resource for learning how to work with DraCor programmable drama corpora.
 
 Project Timeline: October 2025 – June 2026 for Book 1 release candidate; July–December 2026 for Book 2 / Case Studies and further development.
 
@@ -13,14 +13,14 @@ Case-study publication may continue as a rolling publication model beyond the fi
 ## Target Audience
 
 The textbook is designed for:
-- MA students in humanities with little or no Digital Humanities background
+- MA students in the Humanities with little or no Digital Humanities background
 - Library and Information Science students
-- Learners with **no prior programming experience required**
-- Self-study learners and classroom teaching contexts
+- Learners with **no prior programming experience**
+- Self-study and classroom teaching contexts
 
 ## Content Structure
 
-### Book 1: core content
+### Book 1: Core Content
 
 **Preface**
 - Target groups
@@ -32,15 +32,15 @@ The textbook is designed for:
 - Showcases based on existing research (corpus building, network analysis, scalable reading, protagonist analysis)
 
 **Chapter 2.1.** Corpus Building *(Julia & Daniil)*
-- Overview of corpus building in DraCor
+- Descriptive overview of corpus building in DraCor
 
 **Chapter 2.2.** Text Encoding *(Julia & Daniil)*
-- Introduction to XML/TEI
+- Introduction to TEI/XML
 - Encoding texts for DraCor
 - Various methods of supporting and automating the encoding process
 
 **Chapter 3.** Front-End *(Antonio)*
-- Navigation through web interface
+- Navigation through the web interface
 - Network metrics
 - Tabs
 
@@ -54,17 +54,17 @@ The textbook is designed for:
 
 **Closing:** Communicate and Contribute
 
-### Book 2: case studies
+### Book 2: Case Studies
 
 Advanced applications and research examples, developed through an open call for case studies. Depending on the editorial decision, case studies may be published either in a fixed second phase or as a rolling publication model throughout 2026.
 
 ### Content for Future Development
 
 The following topics are marked for later optional inclusion:
-- hosting your own DraCor
-- community interaction (GitHub, commits, issues, mailing list, Mattermost)
-- contributing to DraCor
-- including DraCor in teaching
+- Hosting your own DraCor
+- Community interaction (GitHub, commits, issues, mailing list, Mattermost)
+- Contributing to DraCor
+- Including DraCor in teaching
 
 ## Chapter Template Structure
 
@@ -75,7 +75,7 @@ Each chapter follows this standardised format:
 3. **Learning Outcomes** – What learners will be able to understand or do after completing the chapter
 4. **Theoretical Background** – Conceptual foundation
 5. **Practical Examples** – Hands-on demonstrations
-6. **Exercises** – Practice tasks and self-assessment options
+6. **Exercises** – Practical tasks and self-assessment options
 7. **Teaching Notes** – Guidance for lecturers and instructors
 8. **Further Reading and Resources** – Additional recommendations not necessarily cited in the chapter
 9. **Glossary Entries** – Key terms introduced in the chapter
@@ -86,20 +86,20 @@ Each chapter follows this standardised format:
 
 ### Chapter Implementation
 
-- **Learning outcomes** appear once at the beginning of each chapter (as a bridge between overview and theoretical background)
+- **Learning Outcomes** appear once at the beginning of each chapter (as a bridge between overview and theoretical background)
 - **Prefer Jupyter Notebooks** over plain Markdown where possible
 - **References** are managed via `references.bib`.
 - The bibliography of each chapter should show only works cited in that chapter.
-- Citation keys should be generated consistently, using the Better BibTeX pattern agreed in the editorial guidelines.
+- Citation keys should be generated consistently, using the [Better BibTeX](https://retorque.re/zotero-better-bibtex/citing/index.html) pattern agreed in the editorial guidelines.
 - Duplicate citation keys should be checked and resolved manually.
 
 ## Authorship and AI Use
 
 The DraCor Textbook follows transparent authorship and contribution practices.
 
-Author contributions should be documented according to the Contributor Roles Taxonomy (CRediT). This allows chapters to acknowledge different types of work, including writing, review, code, data preparation, conceptualisation, and editorial work.
+Author contributions should be documented according to the Contributor Roles Taxonomy ([CRediT](https://credit.niso.org/)). This allows chapters to acknowledge different types of work, including writing, review, code, data preparation, conceptualisation, and editorial work.
 
-Chapters should also include a transparent declaration of AI use. Authors may use the GAIDeT Declaration Generator as a recommended tool, but other clear and equivalent forms of declaration are also acceptable. The purpose is to document whether and how AI tools contributed to drafting, coding, editing, translation, feedback, or other parts of the chapter.
+Chapters should also include a transparent declaration of AI use. Authors may use the [GAIDeT Declaration Generator](https://panbibliotekar.github.io/gaidet-declaration/index.html) as a recommended tool or the related GAIDeT Taxonomy, but other clear and equivalent forms of declaration are also acceptable. The purpose is to document whether and how AI tools contributed to drafting, coding, editing, translation, feedback, or other parts of the chapter.
 
 Both the author contribution statement and the AI use declaration should appear **before** the References section.
 
@@ -147,21 +147,21 @@ Maintain consistency with these approved spellings:
 - **(to) license** (verb) 
 - **the licence** (noun)
 - **corpus building** (lowercase, no hyphen)
-- **DraCor** (without article in most contexts; "the DraCor" when grammatically necessary)
+- **DraCor** (without article in most contexts; “the DraCor” when grammatically necessary)
 - **File extensions:** .txt, .json (lowercase with dot)
 - **TEI/XML** rather than XML/TEI
 - **e.g.** and **i.e.** without spaces
 - DraCor corpus names should be written out at first mention, followed by the abbreviation in parentheses where relevant. The abbreviation may then be used afterwards.
-- Use typographic quotation marks and apostrophes in prose: “...”. Use straight quotation marks and apostrophes in code.
-- Use a spaced en dash for parenthetical dashes: text – text. Use sparingly.
+- Use typographic quotation marks and apostrophes in prose: “...” (ALT+0147, ALT+0148); Shakespeare’s (ALT+0146). Use straight quotation marks and apostrophes in code.
+- Use a spaced en dash for parenthetical dashes: text – text (ALT+0150). Use it sparingly.
 
-*Note: A comprehensive terminology list is maintained in the GitHub Wiki under "Guidelines for Authors and Editors"*
+*Note: A comprehensive terminology list is maintained in the GitHub Wiki under “Guidelines for Authors and Editors”*
 
 ### Citation Style
 
 - Use author-date citations in the text.
 - Use footnotes only for additional explanations, not for regular bibliographic references.
-- Use BibTeX for reference management.
+- Use [BibTeX](https://retorque.re/zotero-better-bibtex/citing/index.html) for reference management.
 - Each chapter should include only the references cited in that chapter.
 - “References” and “Further Reading and Resources” are separate sections: “References” contains cited works; “Further Reading and Resources” contains additional recommendations.
 
@@ -205,25 +205,25 @@ Captions should be concise, descriptive and useful for readers. Screenshots shou
 
 ## Development Phases
 
-### Phase 1 – October 2025: scoping & structure
+### Phase 1 – October 2025: Scoping & Structure
 - Define curriculum arc
 - Select ~4 existing DraCor Notebooks to refactor into chapters
 - Finalise chapter structure
 
-### Phase 2 – November–March 2026: refactoring
+### Phase 2 – November–March 2026: Refactoring
 - Convert selected notebooks into textbook chapters
 - Standardise structure across all chapters
 - Simplify code and harmonise visualisation style
 - Add pedagogical framing
 - Ensure progression from beginner to advanced
 
-### Phase 3 – April-May 2026: consolidation and internal review
+### Phase 3 – April-May 2026: Consolidation and Internal Review
 - Harmonise formatting, terminology, and figures
 - Add navigation aids (cross-references, index, glossary)
 - Conduct open editorial review by the DraCor Textbook editors and DraCorOS team
 - Check alignment with [FAIR by Design](https://www.skills4eosc.eu/resources/fair-by-design-methodology)
 
-### Phase 4 – June 2026: release candidate & feedback
+### Phase 4 – June 2026: Release Candidate & Feedback
 - Finalise draft textbook online (GitHub Pages)
 - Document authorship, contributor roles, AI use declarations, and review status for each chapter.
 - Archive release on Zenodo with DOI
@@ -240,7 +240,7 @@ Captions should be concise, descriptive and useful for readers. Screenshots shou
 
 ## Glossary Development
 
-- Reuse existing glossaries: Battle of the Plays glossary, Julia's glossary
+- Reuse existing glossaries: Battle of the Plays glossary, Julia’s glossary
 - Consider developing a **SKOS vocabulary** for reuse scenarios
 - Explore automated glossary generation from chapter content
 - Maintain both chapter-specific and book-wide glossary
@@ -250,9 +250,9 @@ Captions should be concise, descriptive and useful for readers. Screenshots shou
 - **QUADRIGA case studies**: [https://quadriga-dk.github.io/Text-Fallstudie-1/front_page/intro.html](https://quadriga-dk.github.io/Text-Fallstudie-1/front_page/intro.html) 
 - **DraCor Notebooks (HU Berlin):** [https://ibi.pages.cms.hu-berlin.de/notebooks/](https://ibi.pages.cms.hu-berlin.de/notebooks/)
 - **CLS Infra reports** – Check for relevant content
-- Beine, J. (2025). "Chapter 13 How to Figure out a Schemer: Tracing Types of Roman Comedy in Classical Receptions through Digital Methods". In Transnational Encounters in Early Modern Drama, 1450–1750. Leiden, The Netherlands: Brill. https://doi.org/10.1163/9789004724280_015
+- **Network Analysis Glossary:** Beine, J.J. (2025). „How to Figure out a Schemer: Tracing Types of Roman Comedy in Classical Receptions through Digital Methods“. In Transnational Encounters in Early Modern Drama, 1450–1750. Ed. Dinah Wouters and Jan Bloemendal. Leiden: Brill. 308–331. [doi: 10.1163/9789004724280_015](https://doi.org/10.1163/9789004724280_015).
 - **forTEXT learning units:** [https://fortext.net/routinen/lerneinheiten/netzwerkanalyse-mit-gephi](https://fortext.net/routinen/lerneinheiten/netzwerkanalyse-mit-gephi)
-- **Melanie Walsh's *Intro to Cultural Analytics*:** [https://melaniewalsh.github.io/Intro-Cultural-Analytics/welcome.html](https://melaniewalsh.github.io/Intro-Cultural-Analytics/welcome.html)
+- **Melanie Walsh’s *Intro to Cultural Analytics*:** [https://melaniewalsh.github.io/Intro-Cultural-Analytics/welcome.html](https://melaniewalsh.github.io/Intro-Cultural-Analytics/welcome.html)
 - **Battle of the Plays:** [Network Metrics](https://battle-of-the-plays.github.io/#network-graphs-and-values)
 - **Battle of the Plays:** [Slides by Frank Fisher](https://lehkost.github.io/slides/2025-07-01-battle-of-the-plays/#/3/0/1)
 

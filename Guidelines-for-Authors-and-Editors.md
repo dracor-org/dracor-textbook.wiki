@@ -16,7 +16,6 @@ These guidelines define the main editorial, stylistic, and technical conventions
 - Figure captions should be written inside the `{figure}` directive, after the options block, not as a `caption:` field. Each figure should include meaningful alt text and a concise caption explaining what the image shows.
 - Citation keys should be generated consistently, using the following [Better BibTeX](https://retorque.re/zotero-better-bibtex/citing/index.html) pattern: `(auth || title).lower + year + shorttitle(1,1).lower`. For [“add URLs to BibTeX export”](https://retorque.re/zotero-better-bibtex/preferences/export/#add-urls-to-bibtex-export), choose “in the ‘url’ field”.
 
-
 ## Terminology Conventions
 
 Maintain consistency with these approved spellings:
