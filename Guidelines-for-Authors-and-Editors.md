@@ -28,6 +28,16 @@ Then define the footnote at the end of the section or at the end of the chapter:
 
 `[^encoding-note]: This chapter is based on teaching materials developed for previous DraCor workshops.`
 
+Follow these conventions:
+
+* Place the footnote marker after punctuation.
+* Use meaningful and unique labels, for example [^tei-note], [^data-source], or [^glossary-sources].
+* Do not reuse the same label for different footnotes.
+* Keep footnotes short and explanatory.
+* Do not use footnotes in headings.
+* Footnotes may contain MyST citations where necessary.
+* Before submitting a chapter, check that every footnote marker has exactly one matching definition.
+
 ## Terminology Conventions
 
 Maintain consistency with these approved spellings:
