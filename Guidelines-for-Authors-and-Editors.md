@@ -16,6 +16,18 @@ These guidelines define the main editorial, stylistic, and technical conventions
 - Figure captions should be written inside the `{figure}` directive, after the options block, not as a `caption:` field. Each figure should include meaningful alt text and a concise caption explaining what the image shows.
 - Citation keys should be generated consistently, using the following [Better BibTeX](https://retorque.re/zotero-better-bibtex/citing/index.html) pattern: `(auth || title).lower + year + shorttitle(1,1).lower`. For [“add URLs to BibTeX export”](https://retorque.re/zotero-better-bibtex/preferences/export/#add-urls-to-bibtex-export), choose “in the ‘url’ field”.
 
+## Footnotes
+
+Use footnotes only for short explanatory comments that would interrupt the flow of the main text. Do not use footnotes for regular bibliographic references; use author-date citations and the shared `references.bib` file instead.
+
+In Markdown/MyST, add the footnote marker in the text with a unique identifier:
+
+`This point needs a short explanation.[^encoding-note]`
+
+Then define the footnote at the end of the section or at the end of the chapter:
+
+`[^encoding-note]: This chapter is based on teaching materials developed for previous DraCor workshops.`
+
 ## Terminology Conventions
 
 Maintain consistency with these approved spellings:
