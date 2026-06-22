@@ -164,6 +164,14 @@ Maintain consistency with these approved spellings:
 - Use [BibTeX](https://retorque.re/zotero-better-bibtex/citing/index.html) for reference management.
 - Each chapter should include only the references cited in that chapter.
 - “References” and “Further Reading and Resources” are separate sections: “References” contains cited works; “Further Reading and Resources” contains additional recommendations.
+- Use footnotes only for additional explanations, not for regular bibliographic references.
+- Format footnotes using standard Markdown/MyST syntax. Add the marker in the text and define the note with the same unique label: `Programmable corpora can be queried and processed automatically.[^programmable-note]` --> `[^programmable-note]: In this context, “programmable” means that the corpus can be accessed...`
+- Place footnote markers after punctuation.
+- Use meaningful and unique labels, for example [^tei-note], [^data-source], or [^glossary-sources].
+- Do not reuse the same footnote label for different notes.
+- Keep footnotes short and explanatory.
+- Do not use footnotes in headings.
+- If a footnote needs a bibliographic reference, use MyST citation syntax inside the footnote
 
 ### Numbering and File Naming
 
