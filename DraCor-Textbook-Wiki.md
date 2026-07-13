@@ -4,7 +4,7 @@
 
 The **DraCor Textbook** is being developed as a curated, pedagogically structured Open Educational Resource (OER) by the DraCorOS and DraCor Textbook editorial team. It is distinct from the community-driven DraCor Notebooks and serves as a comprehensive teaching resource for learning how to work with DraCor programmable drama corpora.
 
-Project Timeline: October 2025 – June 2026 for Book 1 release candidate; July–December 2026 for Book 2 / Case Studies and further development.
+Project Timeline: October 2025–August 2026 for Book 1 release candidate; August–December 2026 for Book 2 / Case Studies and further development.
 
 Case-study publication may continue as a rolling publication model beyond the first release phase.
 
@@ -14,7 +14,6 @@ Case-study publication may continue as a rolling publication model beyond the fi
 
 The textbook is designed for:
 - MA students in the Humanities with little or no Digital Humanities background
-- Library and Information Science students
 - Learners with **no prior programming experience**
 - Self-study and classroom teaching contexts
 
@@ -22,41 +21,49 @@ The textbook is designed for:
 
 ### Book 1: Core Content
 
-**Preface**
-- Target groups
-- Usage scenarios (autodidactic, teaching, DH introductions)
+**Chapter 1. Preface: Programmable Corpora in Action**  
+*(Antonio Rojas Castro and DraCor Textbook editorial team)*  
+- Target groups of the DraCor Textbook
+- Usage scenarios of the DraCor Textbook (autodidactic, teaching, DH introductions)
+- What is DraCor as Programmable Corpus?
+  - Corpus hosting and research infrastructure
+  - Why use programmable corpora in Computational Literary Studies?
+  - Showcases based on existing research (corpus building, network analysis, scalable reading, protagonist analysis)
 
-**Chapter 1.** What is DraCor as Programmable Corpus? *(Peer)*
-- Corpus hosting and research infrastructure
-- Why use programmable corpora in Computational Literary Studies?
-- Showcases based on existing research (corpus building, network analysis, scalable reading, protagonist analysis)
-
-**Chapter 2.1.** Corpus Building *(Julia & Daniil)*
+**Chapter 2. Corpus Building in DraCor**  
+*(Daniil Skorinkin & Julia J. Beine)* 
 - Descriptive overview of corpus building in DraCor
 
-**Chapter 2.2.** Text Encoding *(Julia & Daniil)*
+**Chapter 3. TEI Encoding: Preparing Texts for Programmable Corpora**  
+*(Julia J. Beine & Daniil Skorinkin)*  
 - Introduction to TEI/XML
 - Encoding texts for DraCor
 - Various methods of supporting and automating the encoding process
 
-**Chapter 3.** Front-End *(Antonio)*
+**Chapter 4. Front-end: Navigating DraCor**  
+*(Antonio Rojas Castro)*  
 - Navigation through the web interface
 - Network metrics
 - Tabs
 
-**Chapter 4.** API *(Ingo)*
+**Chapter 5. API: Working with DraCor Programmatically**  
+*(Ingo Börner)*  
 - Conceptual introduction to APIs
 - Connection to front-end
 - Making requests with Python/R
 
-**Chapter 5.** Infrastructure *(Ingo)*
+**Chapter 6. Infrastructure**  
+*(Ingo Börner)*  
 - Docker
 
-**Closing:** Communicate and Contribute
+**Chapter 7. Outlook**  
+*(DraCor Textbook editorial team)*  
+- the DraCor Textbook as a living resource
+- contribution infrastructure for case studies
 
 ### Book 2: Case Studies
 
-Advanced applications and research examples, developed through an open call for case studies. Depending on the editorial decision, case studies may be published either in a fixed second phase or as a rolling publication model throughout 2026.
+Advanced applications and research examples, developed through an open call for case studies. Depending on the editorial decision, case studies may be published as a rolling publication model starting from late 2026.
 
 ### Content for Future Development
 
@@ -90,7 +97,8 @@ Each chapter follows this standardised format:
 - **Prefer Jupyter Notebooks** over plain Markdown where possible
 - **References** are managed via `references.bib`.
 - The bibliography of each chapter should show only works cited in that chapter.
-- Citation keys should be generated consistently, using the [Better BibTeX](https://retorque.re/zotero-better-bibtex/citing/index.html) pattern agreed in the editorial guidelines.
+- We maintain a Zotero group library for generating the references consistently. Contact Julia J. Beine to be granted access.
+- Citation keys should be generated consistently, using the [Better BibTeX](https://retorque.re/zotero-better-bibtex/citing/index.html) pattern agreed in the [editorial guidelines](https://github.com/dracor-org/dracor-textbook/wiki/Guidelines-for-Authors-and-Editors).
 - Duplicate citation keys should be checked and resolved manually.
 
 ## Authorship and AI Use
@@ -110,8 +118,8 @@ The DraCor Textbook uses an open editorial review model. Reviews are not blind b
 The review process may involve different groups:
 
 - **DraCorOS team:** Antonio Rojas Castro, Ingo Börner, Frank Fischer, Peer Trilcke
-- **DraCor Textbook editorial team:** Antonio Rojas Castro, Ingo Börner, Frank Fischer, Peer Trilcke, Julia Jennifer Beine, Daniil Skorinkin
-- **DraCor Textbook review team:** members of the DraCor community, named in the respective chapters when involved
+- **DraCor Textbook editorial team:** Antonio Rojas Castro, Ingo Börner, Julia Jennifer Beine, Daniil Skorinkin, Peer Trilcke, Frank Fischer
+- **Extended DraCor Textbook review team:** members of the DraCor community, named in the respective chapters when involved
 
 For the first round of core chapters, review is carried out by the DraCor Textbook editors and the DraCorOS team. For later case studies, the editorial team may invite additional reviewers from the DraCor community where appropriate.
 
@@ -128,15 +136,15 @@ The review template should cover at least the following aspects:
 
 ### Language and Style
 
-- Use British English
+- Use British English.
 - Use first person plural where appropriate, for example “we will”.
-- Follow standard title capitalisation rules (use [https://capitalizemytitle.com/](https://capitalizemytitle.com/) for reference)
+- Follow standard title capitalisation rules (use [https://capitalizemytitle.com/](https://capitalizemytitle.com/) for reference).
 - Continue after a colon in lower case, unless the following word is a proper name.
 - Do not use the Oxford comma by default; use it only where it improves clarity.
 - Use italics for titles of plays, books, journals, and key terms.
 - Use quotation marks for article and chapter titles.
 - Use the Saxon genitive for humans, animals, institutions or in certain time expressions. Do not use the saxon genitive for objects. Thus, it is “the design of DraCor”, not “DraCor’s design”.
-- Use bold sparingly, for example for important notes or UI labels.
+- Use bold formatting sparingly, for example for important notes or UI labels.
 - Use “TEI/XML” rather than “XML/TEI”.
 
 ### Terminology Conventions
@@ -159,9 +167,9 @@ Maintain consistency with these approved spellings:
 
 ### Citation Style
 
-- Use author-date citations in the text.
+- Use author-date citations in the text. Follow the [MyST citation syntax](https://mystmd.org/guide/citations).
 - Use footnotes only for additional explanations, not for regular bibliographic references.
-- Use [BibTeX](https://retorque.re/zotero-better-bibtex/citing/index.html) for reference management.
+- Use [BibTeX](https://retorque.re/zotero-better-bibtex/citing/index.html) in the Zotero group library for reference management.
 - Each chapter should include only the references cited in that chapter.
 - “References” and “Further Reading and Resources” are separate sections: “References” contains cited works; “Further Reading and Resources” contains additional recommendations.
 - Use footnotes only for additional explanations, not for regular bibliographic references.
@@ -171,17 +179,17 @@ Maintain consistency with these approved spellings:
 - Do not reuse the same footnote label for different notes.
 - Keep footnotes short and explanatory.
 - Do not use footnotes in headings.
-- If a footnote needs a bibliographic reference, use MyST citation syntax inside the footnote
+- If a footnote needs a bibliographic reference, use [MyST citation syntax](https://mystmd.org/guide/citations) inside the footnote.
 
 ### Numbering and File Naming
 
-Chapter filenames use two-digit numbering, for example `03-front-end-navigating-dracor`.
+Chapter filenames use two-digit numbering, for example `04-front-end-navigating-dracor`.
 
-In prose, chapter references use regular numbering, for example “Chapter 3” rather than “Chapter 03”.
+In prose, chapter references use regular numbering, for example “Chapter 4” rather than “Chapter 04”.
 
-Cross-references should include the chapter number and title where helpful, for example: “see Chapter 3, ‘Front-End: Navigating DraCor’”.
+Cross-references should include the chapter number and title where helpful, for example: “see Chapter 4, ‘Front-End: Navigating DraCor’”.
 
-Assessment filenames should follow the corresponding chapter filename as closely as possible and use a consistent suffix, for example `03-front-end-navigating-dracor-assessment.md`.
+Assessment filenames should follow the corresponding chapter filename as closely as possible and use a consistent suffix, for example `04-front-end-navigating-dracor-assessment.md`.
 
 ### Images, Figures and Screenshots
 
@@ -225,13 +233,13 @@ Captions should be concise, descriptive and useful for readers. Screenshots shou
 - Add pedagogical framing
 - Ensure progression from beginner to advanced
 
-### Phase 3 – April-May 2026: Consolidation and Internal Review
+### Phase 3 – April–July 2026: Consolidation and Internal Review
 - Harmonise formatting, terminology, and figures
 - Add navigation aids (cross-references, index, glossary)
 - Conduct open editorial review by the DraCor Textbook editors and DraCorOS team
 - Check alignment with [FAIR by Design](https://www.skills4eosc.eu/resources/fair-by-design-methodology)
 
-### Phase 4 – June 2026: Release Candidate & Feedback
+### Phase 4 – July–August 2026: Release Candidate & Feedback
 - Finalise draft textbook online (GitHub Pages)
 - Document authorship, contributor roles, AI use declarations, and review status for each chapter.
 - Archive release on Zenodo with DOI
@@ -248,7 +256,7 @@ Captions should be concise, descriptive and useful for readers. Screenshots shou
 
 ## Glossary Development
 
-- Reuse existing glossaries: Battle of the Plays glossary, Julia’s glossary
+- Reuse existing glossaries: Battle of the Plays glossary, Julia J. Beine’s glossary
 - Consider developing a **SKOS vocabulary** for reuse scenarios
 - Explore automated glossary generation from chapter content
 - Maintain both chapter-specific and book-wide glossary
@@ -270,4 +278,3 @@ Captions should be concise, descriptive and useful for readers. Screenshots shou
 - **GitHub Wiki:** editorial guidelines and terminology
 - **GitHub Issues:** task tracking and discussion
 - **Mattermost:** team communication 
-
