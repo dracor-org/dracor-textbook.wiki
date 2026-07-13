@@ -237,11 +237,11 @@ Captions should be concise, descriptive and useful for readers. Screenshots shou
 - Harmonise formatting, terminology, and figures
 - Add navigation aids (cross-references, index, glossary)
 - Conduct open editorial review by the DraCor Textbook editors and DraCorOS team
-- Check alignment with [FAIR by Design](https://www.skills4eosc.eu/resources/fair-by-design-methodology)
 
-### Phase 4 – July–August 2026: Release Candidate & Feedback
+### Phase 4 – July–September 2026: Release Candidate & Feedback
 - Finalise draft textbook online (GitHub Pages)
 - Document authorship, contributor roles, AI use declarations, and review status for each chapter.
+- Check alignment with [FAIR by Design](https://www.skills4eosc.eu/resources/fair-by-design-methodology)
 - Archive release on Zenodo with DOI
 - Circulate for external feedback and, where appropriate, invite reviewers from the DraCor community
 - Prepare for workshop/classroom presentation
