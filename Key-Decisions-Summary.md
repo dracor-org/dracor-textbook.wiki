@@ -65,12 +65,3 @@ This page records the main editorial, organisational and technical decisions for
 
 - CC BY 4.0 is recommended.
 - The licence statement and link should be included in the publication metadata and citation information.
-
-## Under Discussion
-
-- Whether the deadline for case-study proposals should be extended.
-- Whether case studies should become a rolling publication model until the end of 2026.
-- How often external reviewers from the DraCor community should be involved.
-- Final order of authors/editors in the recommended citation.
-- Whether subchapters should be numbered.
-- Long-term glossary strategy.
