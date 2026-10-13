@@ -16,6 +16,20 @@ These guidelines define the main editorial, stylistic, and technical conventions
 - Figure captions should be written inside the `{figure}` directive, after the options block, not as a `caption:` field. Each figure should include meaningful alt text and a concise caption explaining what the image shows.
 - Citation keys should be generated consistently, using the following [Better BibTeX](https://retorque.re/zotero-better-bibtex/citing/index.html) pattern: `(auth || title).lower + year + shorttitle(1,1).lower`. For [“add URLs to BibTeX export”](https://retorque.re/zotero-better-bibtex/preferences/export/#add-urls-to-bibtex-export), choose “in the ‘url’ field”.
 
+## Citations and Bibliographic Configuration
+
+Use author-date citations generated from the shared `references.bib`, rather than displaying citation keys as reader-facing labels.
+
+- Use a narrative citation when the author forms part of the sentence: `{cite:t}` followed by the citation key in backticks. Expected output: “Fischer et al. (2019) describe …”.
+- Use a parenthetical citation when the reference supports a statement: `{cite:p}` followed by the citation key in backticks. Expected output: “… programmable corpora (Fischer et al., 2019).”.
+- Do not add manual parentheses around a parenthetical citation: the citation renderer supplies them.
+- Place sentence-final punctuation after the citation. Keep punctuation required by the sentence outside the citation markup.
+- Check the rendered chapter after editing citations, including punctuation, multiple references and citations in footnotes.
+
+For the Sphinx/Jupyter Book build, document author-date rendering in `_config.yml`, with `sphinxcontrib.bibtex` enabled and `bibtex_reference_style: author_year` under `sphinx.config`. List the shared bibliography in `bibtex_bibfiles`. Chapter bibliography directives should use `:filter: docname in docnames` to restrict their output to works cited in the chapter.
+
+Record the dependency requirement `sphinxcontrib-bibtex>=2.6.0` in `requirements.txt`, rather than treating it as a version constraint in `_config.yml`. These are the configuration requirements to check before release; their presence in the current repository has not been verified in this Wiki update.
+
 ## Footnotes
 
 Use footnotes only for short explanatory comments that would interrupt the flow of the main text. Do not use footnotes for regular bibliographic references; use author-date citations and the shared `references.bib` file instead.

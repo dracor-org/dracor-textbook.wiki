@@ -15,6 +15,14 @@ This page records the main editorial, organisational and technical decisions for
 - The style should be clear, direct, and suitable for learners.
 - Author-date citation style is used.
 
+### Publication Structure and Versioning
+
+- The publication is called **DraCor Textbook**, without a “Book 1” / “Book 2” division.
+- Case studies may be incorporated as future additions to the same resource.
+- Version 1.0 denotes the planned first release; development citations must use their actual version and date.
+- The agreed deadline for current review and editorial tasks is 30 October 2026. This is not a confirmed publication date.
+- Assignments and completion status are maintained in [Editorial Review and Release Tracking](Editorial-Review-and-Release-Tracking).
+
 ### Chapter Structure
 
 - Chapters follow a standardised template.
@@ -47,6 +55,7 @@ This page records the main editorial, organisational and technical decisions for
 
 - Jupyter Notebooks are preferred where executable code is useful.
 - Markdown may be used where no executable code is needed.
+- Citation punctuation and bibliographic configuration requirements are documented in [Guidelines for Authors and Editors](Guidelines-for-Authors-and-Editors).
 - References are managed with [BibTeX](https://retorque.re/zotero-better-bibtex/citing/index.html).
 - Each chapter bibliography should show only works cited in that chapter.
 - Chapter filenames use two-digit numbering.

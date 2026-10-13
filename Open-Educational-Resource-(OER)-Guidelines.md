@@ -45,9 +45,13 @@ To ensure discoverability and proper attribution, include:
 - **Resource Type:** Textbook, Interactive Tutorial
 - **Format:** Jupyter Book (HTML, executable notebooks)
 - **DOI:** [To be assigned via Zenodo]
-- **Version:** v1.0 (with semantic versioning for updates)
-- **Publication Date:** May 2026 (planned)
+- **Version:** v1.0 for the planned first release; use the actual version identifier when citing a development version or a later release.
+- **Publication Date:** To be confirmed. May 2026 was an earlier planning target; it is not the publication date. Use the actual publication date in released metadata.
 - **Keywords:** DraCor, programmable corpora, digital literary studies, TEI, network analysis, drama analysis, computational methods
+
+### Version-Specific Citation
+
+The recommended citation must identify the version actually consulted and its corresponding date. Update the version, publication date, URL or DOI and access date as applicable. Do not describe a development version as v1.0 before that release is published. The current editorial deadline of 30 October 2026 does not establish a publication date.
 
 ### Attribution Guidelines
 

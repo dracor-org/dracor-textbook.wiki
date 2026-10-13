@@ -4,7 +4,7 @@
 
 The **DraCor Textbook** is being developed as a curated, pedagogically structured Open Educational Resource (OER) by the DraCorOS and DraCor Textbook editorial team. It is distinct from the community-driven DraCor Notebooks and serves as a comprehensive teaching resource for learning how to work with DraCor programmable drama corpora.
 
-Project Timeline: October 2025–August 2026 for Book 1 release candidate; August–December 2026 for Book 2 / Case Studies and further development.
+Project Timeline: earlier release targets in May, August and September 2026 are historical. The agreed deadline for the current review and editorial tasks is 30 October 2026. A new publication date has not been confirmed. See [Editorial Review and Release Tracking](Editorial-Review-and-Release-Tracking) for assignments and status.
 
 Case-study publication may continue as a rolling publication model beyond the first release phase.
 
@@ -19,7 +19,7 @@ The textbook is designed for:
 
 ## Content Structure
 
-### Book 1: Core Content
+### Core Content
 
 **Chapter 1. Preface: Programmable Corpora in Action**  
 *(Antonio Rojas Castro and DraCor Textbook editorial team)*  
@@ -61,9 +61,9 @@ The textbook is designed for:
 - the DraCor Textbook as a living resource
 - contribution infrastructure for case studies
 
-### Book 2: Case Studies
+### Future Case Studies
 
-Advanced applications and research examples, developed through an open call for case studies. Depending on the editorial decision, case studies may be published as a rolling publication model starting from late 2026.
+Advanced applications and research examples may be incorporated into the DraCor Textbook through the case-study contribution process. They are not designated as a separate “Book 2”. Their publication schedule remains to be confirmed.
 
 ### Content for Future Development
 
@@ -167,6 +167,8 @@ Maintain consistency with these approved spellings:
 
 ### Citation Style
 
+For citation punctuation and the Sphinx bibliographic configuration, see [Guidelines for Authors and Editors](Guidelines-for-Authors-and-Editors).
+
 - Use author-date citations in the text. Follow the [MyST citation syntax](https://mystmd.org/guide/citations).
 - Use footnotes only for additional explanations, not for regular bibliographic references.
 - Use [BibTeX](https://retorque.re/zotero-better-bibtex/citing/index.html) in the Zotero group library for reference management.
@@ -238,7 +240,7 @@ Captions should be concise, descriptive and useful for readers. Screenshots shou
 - Add navigation aids (cross-references, index, glossary)
 - Conduct open editorial review by the DraCor Textbook editors and DraCorOS team
 
-### Phase 4 – July–September 2026: Release Candidate & Feedback
+### Phase 4 – Release Candidate & Feedback (original target: July–September 2026)
 - Finalise draft textbook online (GitHub Pages)
 - Document authorship, contributor roles, AI use declarations, and review status for each chapter.
 - Check alignment with [FAIR by Design](https://www.skills4eosc.eu/resources/fair-by-design-methodology)
@@ -246,6 +248,8 @@ Captions should be concise, descriptive and useful for readers. Screenshots shou
 - Circulate for external feedback and, where appropriate, invite reviewers from the DraCor community
 - Prepare for workshop/classroom presentation
 - Add to [SSH Open Marketplace](https://marketplace.sshopencloud.eu/)  
+
+The current review and editorial deadline is 30 October 2026. See [Editorial Review and Release Tracking](Editorial-Review-and-Release-Tracking); this deadline does not establish a release date.
 
 ## Deliverables
 
