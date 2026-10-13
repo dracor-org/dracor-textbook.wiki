@@ -4,7 +4,7 @@
 
 The **DraCor Textbook** is being developed as a curated, pedagogically structured Open Educational Resource (OER) by the DraCorOS and DraCor Textbook editorial team. It is distinct from the community-driven DraCor Notebooks and serves as a comprehensive teaching resource for learning how to work with DraCor programmable drama corpora.
 
-Project Timeline: earlier release targets in May, August and September 2026 are historical. The agreed deadline for the current review and editorial tasks is 30 October 2026. A new publication date has not been confirmed. See [Editorial Review and Release Tracking](Editorial-Review-and-Release-Tracking) for assignments and status.
+The agreed deadline for the current review and editorial tasks is 30 October 2026. A new publication date has not been confirmed. See [Editorial Review and Release Tracking](Editorial-Review-and-Release-Tracking) for assignments and status.
 
 Case-study publication may continue as a rolling publication model beyond the first release phase.
 
