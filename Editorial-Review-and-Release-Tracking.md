@@ -26,7 +26,7 @@ Last updated: **16 October 2026**.
 
 | Milestone | Status |
 | --- | --- |
-| Finalise and check the online release candidate | November planned; completion not recorded |
+| Finalise and check the online release candidate | **November/December planned**; completion not recorded |
 | Archive version 1.0 on Zenodo with DOI, licence and citation metadata | Planned; Antonio’s target is before the end of 2026; exact date not confirmed |
 | Disseminate the first release | Planned; schedule and responsibility to confirm |
 
