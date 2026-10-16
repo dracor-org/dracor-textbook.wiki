@@ -2,8 +2,6 @@
 
 Last updated: **16 October 2026**.
 
-This page brings together completed reviews, outstanding editorial work and release planning in preparation for the **Jour Fixe on 23 October 2026**. It draws on the chapter metadata, the existing editorial plan and updates provided by Antonio Rojas Castro.
-
 The agreed deadline for the current editorial work remains **30 October 2026**. This is not a confirmed publication date. An accepted assignment does not imply a completed review; a completed review does not imply that every suggested correction has been implemented. “Not recorded” means that completion is not documented in the information available for this update.
 
 ## Chapter Review Status
