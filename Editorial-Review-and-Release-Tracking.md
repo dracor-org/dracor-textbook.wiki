@@ -50,9 +50,7 @@ Antonio has undertaken editorial review of the core chapters and considers all c
 | Finalise and check the online release candidate | Planned; completion not recorded |
 | Archive version 1.0 on Zenodo with DOI, licence and citation metadata | Planned; Antonio’s target is before the end of 2026; exact date not confirmed |
 | Disseminate the first release | Planned; schedule and responsibility to confirm |
-| Obtain external review and incorporate improvements | Proposed for **2027**; team agreement to be recorded |
 
-- Earlier publication targets in May, August and September 2026 are historical planning dates. The November phase heading in the main documentation does not establish a confirmed release date.
 - Version **1.0** denotes the planned first release. Development versions must be cited with their actual version and date.
 - Archive the release with consistent version, author/contributor, licence and citation information, and a DOI.
 - Before release, complete the relevant checks documented in [Guidelines for Authors and Editors](Guidelines-for-Authors-and-Editors).
