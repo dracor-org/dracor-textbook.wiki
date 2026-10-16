@@ -26,9 +26,7 @@ Last updated: **16 October 2026**.
 
 | Milestone | Status |
 | --- | --- |
-| Jour Fixe: review the project overview and outstanding items | **23 October 2026** |
-| Close the current editorial tasks | **30 October 2026**; agreed editorial deadline |
-| Finalise and check the online release candidate | Planned; completion not recorded |
+| Finalise and check the online release candidate | November planned; completion not recorded |
 | Archive version 1.0 on Zenodo with DOI, licence and citation metadata | Planned; Antonio’s target is before the end of 2026; exact date not confirmed |
 | Disseminate the first release | Planned; schedule and responsibility to confirm |
 
