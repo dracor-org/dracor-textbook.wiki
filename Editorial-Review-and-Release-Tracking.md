@@ -2,8 +2,6 @@
 
 Last updated: **16 October 2026**.
 
-The agreed deadline for the current editorial work remains **30 October 2026**. This is not a confirmed publication date. An accepted assignment does not imply a completed review; a completed review does not imply that every suggested correction has been implemented. “Not recorded” means that completion is not documented in the information available for this update.
-
 ## Chapter Review Status
 
 | Chapter | Completed work / current evidence | Outstanding work or confirmation | Deadline |
