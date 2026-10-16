@@ -33,7 +33,6 @@ These entries identify gaps between the plan and the recorded state. They do not
 
 | Planned item | Current position / action needed |
 | --- | --- |
-| **Two reviews per chapter** | The 22 September editorial discussion established this criterion. Two completed reviews per chapter are not demonstrated by the available records. Record actual coverage and any agreed exceptions for version 1.0; do not count authorial revision as a separate review. |
 | **Chapter 7: Outlook** | Still listed in the [Main Documentation](DraCor-Textbook-Wiki), but no chapter file or status was supplied. Confirm whether it is retained, integrated elsewhere or deferred. |
 | **Authorship, CRediT contributions, AI use declarations and review status** | Retain the final consistency check required by the consolidation plan. Credit completed contributions accurately. |
 | **FAIR-by-Design alignment** | Included in the original release plan; completion is not recorded. Confirm scope and responsibility. |
