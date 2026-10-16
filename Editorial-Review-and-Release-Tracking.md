@@ -38,8 +38,6 @@ These entries identify gaps between the plan and the recorded state. They do not
 | **Authorship, CRediT contributions, AI use declarations and review status** | Retain the final consistency check required by the consolidation plan. Credit completed contributions accurately. |
 | **FAIR-by-Design alignment** | Included in the original release plan; completion is not recorded. Confirm scope and responsibility. |
 | **SSH Open Marketplace listing and dissemination** | Included in the original plan; completion is not recorded. Schedule alongside or after the release as appropriate. Adapted DARIAH Campus tutorials remain optional. |
-| **External feedback and review** | The main documentation places external feedback in the November 2026 phase. Antonio proposes external review in 2027, after version 1.0. Record the agreed timetable and align the documentation. |
-| **Future case studies and glossary development** | Keep future case studies and optional developments, such as a SKOS vocabulary or automated glossary generation, separate from the first-release work. No separate “Book 2” is planned. |
 
 ## Release Tracking
 
