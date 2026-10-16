@@ -17,7 +17,7 @@ Last updated: **16 October 2026**.
 
 | Planned item | Current position / action needed |
 | --- | --- |
-| **Chapter 7: Outlook** | Still listed in the [Main Documentation](DraCor-Textbook-Wiki), but no chapter file or status was supplied. Confirm whether it is retained, integrated elsewhere or deferred. |
+| **Chapter 7: Outlook** | Still listed in the [Main Documentation](DraCor-Textbook-Wiki), but is it really necessary?|
 | **Authorship, CRediT contributions, AI use declarations and review status** | Retain the final consistency check required by the consolidation plan. Credit completed contributions accurately. |
 | **FAIR-by-Design alignment** | Included in the original release plan; completion is not recorded. Confirm scope and responsibility. |
 | **SSH Open Marketplace listing and dissemination** | Included in the original plan; completion is not recorded. Schedule alongside or after the release as appropriate. Adapted DARIAH Campus tutorials remain optional. |
