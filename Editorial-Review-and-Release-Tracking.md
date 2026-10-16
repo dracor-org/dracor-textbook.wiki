@@ -13,8 +13,6 @@ Last updated: **16 October 2026**.
 | **5. API: Working with DraCor Programmatically** | Metadata records “Revised”, with Antonio Rojas Castro as reviewer. | Julia’s second review is pending/unconfirmed. Mainly formal suggestions were requested, to be implemented by Antonio. Additional proposed corrections await author feedback/permission. | 30 October |
 | **6. Infrastructure** | Metadata records “Revised”, with Antonio Rojas Castro as reviewer. | Implement the agreed title change and update filenames, URLs and internal references. No second reviewer is identified in the available records. | 30 October |
 
-The earlier tracker grouped Chapters 1 and 2 under Frank’s assignment. This update corrects that entry: an explicit request to Frank to review the Preface is not established, and he has not confirmed acceptance. Julia has accepted the Preface review. Frank’s Chapter 2 reading is tracked separately.
-
 ## Editorial Tasks
 
 | Task | Responsible editor / contributor | Deadline | Status and next step |
