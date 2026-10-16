@@ -11,7 +11,7 @@ Last updated: **16 October 2026**.
 | **3. TEI Encoding: Preparing Texts for Programmable Corpora** | Antonio has carried out an editorial review and identified proposed corrections. | Proposed formal corrections await author feedback/permission before implementation. Metadata still lists Antonio and an unspecified additional reviewer as planned. No second completed review is documented. | 30 October |
 | **4. Front-end: Navigating DraCor** | Metadata records “Revised”, with Julia Jennifer Beine as reviewer; Antonio has revised the chapter as author. | Clarification of the “All-in” indicator remains outstanding. | 30 October |
 | **5. API: Working with DraCor Programmatically** | Metadata records “Revised”, with Antonio Rojas Castro as reviewer. | Julia’s second review is pending. Mainly formal suggestions were requested, to be implemented by Antonio. Additional proposed corrections await author feedback/permission. | 30 October |
-| **6. Infrastructure** | Metadata records “Revised”, with Antonio Rojas Castro as reviewer. | Implement the agreed title change and update filenames, URLs and internal references. No second reviewer is identified: volunteers?. | 30 October |
+| **6. Infrastructure** | Metadata records “Revised”, with Antonio Rojas Castro as reviewer. | Implement the agreed title change and update filenames, URLs and internal references. No second reviewer is identified: volunteers? | 30 October |
 
 ## Original Plan: Items to Reconcile
 
