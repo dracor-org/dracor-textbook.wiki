@@ -10,8 +10,24 @@ Last updated: **20 October 2026**.
 | **2. Corpus Building in DraCor** | Daniil Skorinkin; Julia Jennifer Beine | Antonio and Frank have reviewed the chapter. Frank submitted his review as a pull request. | Julia is addressing Frank’s proposed changes. Metadata still lists Antonio and Frank as “Planned reviewers” and needs to reflect their completed reviews. | 2 November |
 | **3. TEI Encoding: Preparing Texts for Programmable Corpora** | Julia Jennifer Beine; Daniil Skorinkin | Antonio has completed an editorial review and identified proposed formal corrections. | The proposed corrections await author feedback and permission before implementation. Metadata needs to reflect Antonio’s completed review; the additional planned reviewer remains unspecified. **A second reviewer is needed. Any volunteers?** | 2 November |
 | **4. Front-end: Navigating DraCor** | Antonio Rojas Castro | Metadata records “Revised” and names Julia Jennifer Beine as reviewer. Antonio has revised the chapter as author. | Clarification of the “All-in” indicator remains pending. **No second completed review is documented. Any volunteers?** | 2 November |
-| **5. API: Working with DraCor Programmatically** | Ingo Börner | Metadata records “Revised” and names Antonio Rojas Castro as reviewer. | Julia’s second review is pending; mainly formal suggestions were requested, which Antonio will implement. Additional proposed corrections await author feedback and permission, including [Carsten’s proposed changes in Pull Request #24](https://github.com/dracor-org/dracor-textbook/pull/24). The self-assessment tests were created by Antonio Rojas Castro using AI. How to acknowledge this in section “11. AI Use Declaration” remains to be discussed. | 2 November |
-| **6. Infrastructure** | Ingo Börner | Antonio has completed the first review. Metadata records “Revised” and names Antonio Rojas Castro as reviewer. | The title change and corresponding updates to filenames, URLs and internal references remain pending. The self-assessment tests were created by Antonio Rojas Castro using AI. How to acknowledge this in section “11. AI Use Declaration” remains to be discussed. **A second reviewer is needed. Any volunteers?** | 2 November |
+| **5. API: Working with DraCor Programmatically** | Ingo Börner | Metadata records “Revised” and names Antonio Rojas Castro as reviewer. | Julia’s second review is pending; mainly formal suggestions were requested, which Antonio will implement. Additional proposed corrections await author feedback and permission, including [Carsten’s proposed changes in Pull Request #24](https://github.com/dracor-org/dracor-textbook/pull/24). **The self-assessment tests were created by Antonio Rojas Castro using AI. How to acknowledge this in section “11. AI Use Declaration” remains to be discussed.** | 2 November |
+| **6. Infrastructure** | Ingo Börner | Antonio has completed the first review. Metadata records “Revised” and names Antonio Rojas Castro as reviewer. | The title change and corresponding updates to filenames, URLs and internal references remain pending. **The self-assessment tests were created by Antonio Rojas Castro using AI. How to acknowledge this in section “11. AI Use Declaration” remains to be discussed. A second reviewer is needed. Any volunteers?** | 2 November |
+
+## Editorial Roles and Revision Workflow
+
+The revisions are usually implemented by the chapter author(s). In some cases, the revisions have been suggested and implemented on GitHub by the editorial reviewer(s) themselves, most prominently via pull requests. The related changes have been authorised by the respective chapter author(s). Revisions based on the DraCor Textbook stylesheet have been implemented by Antonio Rojas Castro and Julia Jennifer Beine with the consent of the chapter author(s).
+
+| Role / contribution | Responsibility and documentation |
+| --- | --- |
+| **Chapter author(s)** | Write the chapter, respond to review comments and usually implement revisions. Authorise changes implemented by reviewers or editors. Chapter authorship is recorded separately from review and editorial contributions. |
+| **Editorial reviewer(s)** | Review the chapter and suggest corrections. May also implement authorised changes, including through pull requests. Record the reviewer’s name, review status and relevant evidence; distinguish a completed review from pending implementation. |
+| **Stylesheet editing** | Antonio Rojas Castro and Julia Jennifer Beine have implemented stylesheet-based revisions with the consent of the chapter author(s). Record these editorial contributions separately from chapter authorship. |
+| **Maintainer(s)** | Keep a chapter technically up to date with the current software or infrastructure, for example by updating interface descriptions, screenshots, code examples or API instructions. This role may be undertaken by an author, editor, reviewer or new contributor. Responsibility for maintenance in this OER has not yet been assigned. |
+| **Contributor(s)** | Usually readers or users who identify an error or propose an improvement while working with a chapter. They contribute by opening a GitHub issue or submitting a pull request with a proposed change. Such contributions do not automatically imply chapter authorship or ongoing maintenance responsibility. |
+
+**Future maintenance — to be discussed:** Agree who will maintain the chapters after DraCorOS ends, how technical updates will be identified and coordinated, and how proposed changes will be reviewed and approved. The maintainer role describes a necessary function; no person has yet been assigned this responsibility.
+
+A person may hold more than one role. Authorial revision, stylesheet editing and implementation of corrections should not automatically be counted as an additional review. Planned reviews, completed reviews, author authorisation and implemented revisions should be documented separately, with dates and issue or pull request links where available. The role descriptions above clarify contributions; they do not assign additional reviews.
 
 ## Original Plan: Items to Reconcile
 
@@ -27,8 +43,8 @@ Last updated: **20 October 2026**.
 | Milestone | Status |
 | --- | --- |
 | Finalise and check the online release candidate | **November/December planned**; completion not recorded |
-| Archive version 1.0 on Zenodo with DOI, licence and citation metadata + SSH Open Marketplace | Planned; Antonio’s target is before the end of 2026; exact date not confirmed |
-| Disseminate the first release | December planned; Antonio is responsible |
+| Archive version 1.0 on Zenodo with DOI, licence and citation metadata | Planned; Antonio’s target is before the end of 2026; exact date not confirmed |
+| Disseminate the first release | Planned; schedule and responsibility to confirm |
 
 ## Varia 
 
