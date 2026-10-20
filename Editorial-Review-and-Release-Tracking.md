@@ -1,17 +1,17 @@
 # Editorial Review and Release Tracking
 
-Last updated: **19 October 2026**.
+Last updated: **20 October 2026**.
 
 ## Chapter Review Status
 
-| Chapter | Completed work / current evidence | Outstanding work or confirmation | Deadline |
-| --- | --- | --- | --- |
-| **1. Preface: Programmable Corpora in Action** | Antonio’s authorial and editorial work; version 0.5 (15 September). Metadata records “in progress”. Julia Jennifer Beine has accepted the review. | Julia’s comments are pending. The metadata currently names reviewer groups, not individual reviewers. **No second completed review is documented. Volunteer?** | 2 November |
-| **2. Corpus Building in DraCor** | Antonio and Frank have reviewed the chapter. | Frank has reviewed the chapter with a Pull request; Julia is working on those changes. Metadata lists Antonio and Frank as “Planned reviewers”; Antonio’s completed review needs to be reflected yet. | 2 November |
-| **3. TEI Encoding: Preparing Texts for Programmable Corpora** | Antonio has carried out an editorial review and identified proposed corrections. | Proposed formal corrections await author feedback/permission before implementation. Metadata lists Antonio and an unspecified additional reviewer as planned. **No second completed review is documented. Volunteer?** | 2 November |
-| **4. Front-end: Navigating DraCor** | Metadata records “Revised”, with Julia Jennifer Beine as reviewer; Antonio has revised the chapter as author. | Clarification of the “All-in” indicator remains outstanding. **No second completed review is documented. Volunteer?** | 2 November |
-| **5. API: Working with DraCor Programmatically** | Metadata records “Revised”, with Antonio Rojas Castro as reviewer. | Julia’s second review is pending. Mainly formal suggestions were requested, to be implemented by Antonio. Additional proposed corrections await author feedback/permission, including Carsten's [changes documented in Pull Request 24](https://github.com/dracor-org/dracor-textbook/pull/24). | 2 November |
-| **6. Infrastructure** | Metadata records “Revised”, with Antonio Rojas Castro as reviewer. | First revision done by Antonio. Pending: implement title change and update filenames, URLs and internal references. **No second reviewer is identified: any volunteer?** | 2 November |
+| Chapter | Author(s) | Completed work / current evidence | Outstanding work or confirmation | Deadline |
+| --- | --- | --- | --- | --- |
+| **1. Preface: Programmable Corpora in Action** | Antonio Rojas Castro | Antonio has completed authorial and editorial work for version 0.5 (15 September). Metadata still records “In progress”. Julia Jennifer Beine has agreed to review the chapter. | Julia’s review is pending. Metadata needs to name individual reviewers rather than reviewer groups and reflect the current status. **A second reviewer is needed. Any volunteers?** | 2 November |
+| **2. Corpus Building in DraCor** | Daniil Skorinkin; Julia Jennifer Beine | Antonio and Frank have reviewed the chapter. Frank submitted his review as a pull request. | Julia is addressing Frank’s proposed changes. Metadata still lists Antonio and Frank as “Planned reviewers” and needs to reflect their completed reviews. | 2 November |
+| **3. TEI Encoding: Preparing Texts for Programmable Corpora** | Julia Jennifer Beine; Daniil Skorinkin | Antonio has completed an editorial review and identified proposed formal corrections. | The proposed corrections await author feedback and permission before implementation. Metadata needs to reflect Antonio’s completed review; the additional planned reviewer remains unspecified. **A second reviewer is needed. Any volunteers?** | 2 November |
+| **4. Front-end: Navigating DraCor** | Antonio Rojas Castro | Metadata records “Revised” and names Julia Jennifer Beine as reviewer. Antonio has revised the chapter as author. | Clarification of the “All-in” indicator remains pending. **No second completed review is documented. Any volunteers?** | 2 November |
+| **5. API: Working with DraCor Programmatically** | Ingo Börner | Metadata records “Revised” and names Antonio Rojas Castro as reviewer. | Julia’s second review is pending; mainly formal suggestions were requested, which Antonio will implement. Additional proposed corrections await author feedback and permission, including [Carsten’s proposed changes in Pull Request #24](https://github.com/dracor-org/dracor-textbook/pull/24). **The self-assessment tests were created by Antonio Rojas Castro using AI. How to acknowledge this in section “11. AI Use Declaration” remains to be discussed.** | 2 November |
+| **6. Infrastructure** | Ingo Börner | Antonio has completed the first review. Metadata records “Revised” and names Antonio Rojas Castro as reviewer. | The title change and corresponding updates to filenames, URLs and internal references remain pending. **The self-assessment tests were created by Antonio Rojas Castro using AI. How to acknowledge this in section “11. AI Use Declaration” remains to be discussed. A second reviewer is needed. Any volunteers?** | 2 November |
 
 ## Original Plan: Items to Reconcile
 
