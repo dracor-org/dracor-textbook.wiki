@@ -46,7 +46,7 @@ A person may hold more than one role. Authorial revision, stylesheet editing and
 | Milestone | Status |
 | --- | --- |
 | Finalise and check the online release candidate | **November/December planned**; completion not recorded |
-| Archive version 1.0 on Zenodo with DOI, licence and citation metadata | Planned; Antonio’s target is before the end of 2026; exact date not confirmed |
+| Archive version 1.0 on Zenodo with DOI, licence and citation metadata | The publication target remains before the end of 2026, subject to confirmation by the editorial team. The timing and scope of external review remain to be agreed. |
 | Disseminate the first release | Planned; schedule and responsibility to confirm |
 
 ## Varia 
@@ -55,3 +55,11 @@ A person may hold more than one role. Authorial revision, stylesheet editing and
 - Archive the release with consistent version, author/contributor, licence and citation information, and a DOI.
 - Before release, complete the relevant checks documented in [Guidelines for Authors and Editors](Guidelines-for-Authors-and-Editors).
 - Update this page when review confirmations, agreed corrections and release decisions become available. Record completion dates and issue links where available; do not infer completion from silence.
+
+## Questions for the November Editorial Meeting
+
+- What checks and reviews are required before version 1.0?
+- Is a second review required for every chapter or recommended where useful?
+- Which changes may editors implement directly and which require author confirmation?
+- Who confirms that each chapter is ready for release?
+- Who will coordinate technical maintenance after DraCorOS?
