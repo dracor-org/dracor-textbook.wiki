@@ -22,7 +22,7 @@ The textbook is designed for:
 ### Core Content
 
 **Chapter 1. Preface: Programmable Corpora in Action**  
-*(Antonio Rojas Castro and DraCor Textbook editorial team)*  
+*(Antonio Rojas Castro)*  
 - Target groups of the DraCor Textbook
 - Usage scenarios of the DraCor Textbook (autodidactic, teaching, DH introductions)
 - What is DraCor as Programmable Corpus?
