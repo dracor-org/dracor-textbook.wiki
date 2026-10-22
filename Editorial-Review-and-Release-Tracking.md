@@ -1,6 +1,6 @@
 # Editorial Review and Release Tracking
 
-Last updated: **20 October 2026**.
+Last updated: **22 October 2026**.
 
 ## Chapter Review Status
 
