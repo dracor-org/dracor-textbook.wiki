@@ -18,7 +18,7 @@ This page records the main editorial, organisational and technical decisions for
 ### Publication Structure and Versioning
 
 - The publication is called **DraCor Textbook**, without a “Book 1” / “Book 2” division.
-- Case studies may be incorporated as future additions to the same resource.
+- Case studies may be incorporated as future additions to the same resource or provided in a separated repository, possibly via a dedicated submission system. The decision depends on the publication strategies, especially on the clear assignment of a DOI to a specific DraCor Textbook version.
 - Version 1.0 denotes the planned first release; development citations must use their actual version and date.
 - The agreed deadline for current review and editorial tasks is 30 October 2026. This is not a confirmed publication date.
 - Assignments and completion status are maintained in [Editorial Review and Release Tracking](Editorial-Review-and-Release-Tracking).
