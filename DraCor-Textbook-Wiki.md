@@ -13,7 +13,7 @@ Case-study publication may continue as a rolling publication model beyond the fi
 ## Target Audience
 
 The textbook is designed for:
-- MA students in the Humanities with little or no Digital Humanities background
+- BA and MA students in the Humanities with little or no Digital Humanities background
 - Learners with **no prior programming experience**
 - Self-study and classroom teaching contexts
 
@@ -52,7 +52,7 @@ The textbook is designed for:
 - Connection to front-end
 - Making requests with Python/R
 
-**Chapter 6. Infrastructure**  
+**Chapter 6. DraCor in the Context of Research Infrastructures**  
 *(Ingo Börner)*  
 - Docker
 
@@ -131,6 +131,8 @@ The review template should cover at least the following aspects:
 - executability of code, exercises, and assessments
 - linguistic quality
 - adherence to the stylesheet and chapter template
+
+For more information on how revisions have been implemented on GitHub, see the [Editorial Review and Release Tracking](Editorial-Review-and-Release-Tracking) page.
 
 ## Editorial Guidelines
 
@@ -278,7 +280,8 @@ The current review and editorial deadline is 30 October 2026. See [Editorial Rev
 
 ## Collaboration Tools
 
+Besides editorial meetings, we use the following collaboration tools.
 - **GitHub Repository:** main development platform
 - **GitHub Wiki:** editorial guidelines and terminology
 - **GitHub Issues:** task tracking and discussion
-- **Mattermost:** team communication 
+- **Mattermost:** team communication
