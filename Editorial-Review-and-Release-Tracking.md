@@ -22,6 +22,8 @@ The revisions are usually implemented by the chapter author(s). In some cases, t
 
 ** Roles and contributions: to be discussed**
 
+These role descriptions are proposed for discussion and confirmation by the editorial team in November. They do not, by themselves, establish retrospective author approval of individual changes.
+
 | **Chapter author(s)** | Write the chapter, respond to review comments and usually implement revisions. Authorise changes implemented by reviewers or editors. Chapter authorship is recorded separately from review and editorial contributions. |
 | **Editorial reviewer(s)** | Review the chapter and suggest corrections. May also implement authorised changes, including through pull requests. Record the reviewer’s name, review status and relevant evidence; distinguish a completed review from pending implementation. |
 | **Stylesheet editing** | Antonio Rojas Castro and Julia Jennifer Beine have implemented stylesheet-based revisions with the consent of the chapter author(s). Record these editorial contributions separately from chapter authorship. |
