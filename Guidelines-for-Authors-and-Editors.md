@@ -1,3 +1,7 @@
+# Guidelines for Authors and Editors
+
+Last updated: **12 November 2026**.
+
 These guidelines define the main editorial, stylistic, and technical conventions for the DraCor Textbook. They are intended for chapter authors, editors, reviewers, and contributors.
 
 ## Language and Style
@@ -38,7 +42,7 @@ In Markdown/MyST, add the footnote marker in the text with a unique identifier:
 
 `This point needs a short explanation.[^encoding-note]`
 
-Then define the footnote at the end of the section or at the end of the chapter:
+Collect all footnote definitions at the end of the chapter in section **14. Footnotes**:
 
 `[^encoding-note]: This chapter is based on teaching materials developed for previous DraCor workshops.`
 
@@ -62,6 +66,10 @@ Maintain consistency with these approved spellings:
 - **corpus building**: lower case, no hyphen
 - **DraCor**: without article in most contexts; use “the DraCor” only when grammatically necessary
 - **TEI/XML**: preferred over XML/TEI
+- **Format names**: XML, JSON and CSV; use TEI/XML for TEI encoded in XML. Distinguish these names from file extensions.
+- **data frame** in prose; `DataFrame` when referring to the code class.
+- **dataset**: one word.
+- **programmable corpora**: lower case, without quotation marks.
 - **File extensions**: `.txt`, `.json`, `.xml`, `.csv`, `.ipynb` in lower case and with a dot
 - **e.g.** and **i.e.**: without spaces between letters
 - **GitHub**, **Jupyter Book**, **Jupyter Notebook**, **Python**, **R**, **API**, **OER**, **FAIR**
@@ -70,3 +78,61 @@ Maintain consistency with these approved spellings:
 Example:
 
 > The German Drama Corpus (GerDraCor) contains German-language plays. In GerDraCor, each play has a stable play ID.
+
+## Titles, Emphasis and Typography
+
+- Use standard title capitalisation for headings.
+- Use italics for titles of plays, books and journals; use quotation marks for article and chapter titles.
+- Use bold for key terms and emphasis, sparingly. Do not use italics for these purposes.
+- Use typographic quotation marks and apostrophes in prose: “...” and Shakespeare’s. Use straight quotation marks and apostrophes in code.
+- Use a spaced en dash for parenthetical dashes: text – text. Use it sparingly.
+
+## Chapter Sections and Metadata
+
+- Write **Further Reading and Resources** in prose, explaining the relevance of the recommended resources. Keep it separate from **References**, which lists works cited in the chapter.
+- Remove the introductory “How to use this chapter” note, if existing. Preserve necessary information in **Overview**, **Requirements and Competences** or **Teaching Notes**, as appropriate.
+- Use **Licence** in chapter metadata and provide the licence statement and link.
+- Collect footnote definitions in **14. Footnotes**, after **References**.
+- **Proposed convention:** sort chapter glossaries alphabetically. Antonio proposed this on 12 November 2026; collective confirmation remains pending in [#35](https://github.com/dracor-org/dracor-textbook/issues/35).
+
+## Documentation of These Updates
+
+The meeting of 11 November 2026 confirmed prose for Further Reading, removal of the introductory usage note, italics for work titles, bold for key terms and emphasis, and lower-case “chapter” and “section” in cross-references ([#36](https://github.com/dracor-org/dracor-textbook/issues/36), [#37](https://github.com/dracor-org/dracor-textbook/issues/37), [#41](https://github.com/dracor-org/dracor-textbook/issues/41), [#42](https://github.com/dracor-org/dracor-textbook/issues/42)).
+
+## Numbering and File Naming
+
+Chapter filenames use two-digit numbering, for example `04-front-end-navigating-dracor`.
+
+In prose, chapter references use regular numbering, for example “chapter 4” rather than “chapter 04”.
+
+At first mention, give the chapter number, full title and hyperlink, for example: “chapter 4, *Front-end: Navigating DraCor*”. Later references may use the number alone, for example “chapter 4”. Use lower-case “chapter” and “section” in running-text cross-references.
+
+Assessment filenames should follow the corresponding chapter filename as closely as possible and use a consistent suffix, for example `04-front-end-navigating-dracor-assessment.md`.
+
+## Images, Figures and Screenshots
+
+Figures should include meaningful alt text and captions.
+
+In Jupyter Book / MyST, the caption of a figure should be written inside the figure directive, after the options block. Do not use `caption:` inside the YAML/options block, because it may not be rendered.
+
+Use this format:
+
+```{figure} ../images/chapter-folder/example-image.png
+---
+alt: "Short description of the image."
+width: 100%
+---
+Caption text. Explain briefly what the figure shows and why it is relevant.
+```
+
+Avoid this format:
+
+```{figure} ../images/chapter-folder/example-image.png
+---
+alt: "Short description of the image."
+caption: "Caption text."
+width: 100%
+---
+```
+
+Captions should be concise, descriptive and useful for readers. Screenshots should be updated when the interface changes substantially.
