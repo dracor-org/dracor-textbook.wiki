@@ -4,9 +4,7 @@
 
 The **DraCor Textbook** is being developed as a curated, pedagogically structured Open Educational Resource (OER) by the DraCorOS and DraCor Textbook editorial team. It is distinct from the community-driven DraCor Notebooks and serves as a comprehensive teaching resource for learning how to work with DraCor programmable drama corpora.
 
-The agreed deadline for the current review and editorial tasks is 30 October 2026. A new publication date has not been confirmed. See [Editorial Review and Release Tracking](Editorial-Review-and-Release-Tracking) for assignments and status.
-
-Case-study publication may continue as a rolling publication model beyond the first release phase.
+Following the meeting of 11 November 2026, substantial reviews are due on 27 November, the release candidate is to be prepared by 9 December and tested on 10 December and final feedback is scheduled for 11 December. See [Editorial Review and Release Tracking](Editorial-Review-and-Release-Tracking) for assignments and status.
 
 **Repository:** [https://github.com/dracor-org/dracor-textbook](https://github.com/dracor-org/dracor-textbook)
 
@@ -56,18 +54,9 @@ The textbook is designed for:
 *(Ingo Börner)*  
 - Docker
 
-**Chapter 7. Outlook**  
-*(DraCor Textbook editorial team)*  
-- the DraCor Textbook as a living resource
-- contribution infrastructure for case studies
-
-### Future Case Studies
-
-Advanced applications and research examples may be incorporated into the DraCor Textbook through the case-study contribution process. They are not designated as a separate “Book 2”. Their publication schedule remains to be confirmed.
-
 ### Content for Future Development
 
-The following topics are marked for later optional inclusion:
+The following earlier ideas remain optional and are not commitments for the first release or assigned maintenance tasks:
 - Hosting your own DraCor
 - Community interaction (GitHub, commits, issues, mailing list, Mattermost)
 - Contributing to DraCor
@@ -90,11 +79,12 @@ Each chapter follows this standardised format:
 11. **AI Use Declaration** – Transparent statement on whether and how AI tools were used
 12. **Author Contributions** – Contributor roles according to the CRediT taxonomy
 13. **References** – Works cited in the chapter
+14. **Footnotes** – Footnote definitions collected at the end of the chapter
 
 ### Chapter Implementation
 
 - **Learning Outcomes** appear once at the beginning of each chapter (as a bridge between overview and theoretical background)
-- **Prefer Jupyter Notebooks** over plain Markdown where possible
+- Prefer Jupyter Notebooks where executable code is useful; Markdown may be used elsewhere.
 - **References** are managed via `references.bib`.
 - The bibliography of each chapter should show only works cited in that chapter.
 - We maintain a Zotero group library for generating the references consistently. Contact Julia J. Beine to be granted access.
@@ -121,7 +111,7 @@ The review process may involve different groups:
 - **DraCor Textbook editorial team:** Antonio Rojas Castro, Ingo Börner, Julia Jennifer Beine, Daniil Skorinkin, Peer Trilcke, Frank Fischer
 - **Extended DraCor Textbook review team:** members of the DraCor community, named in the respective chapters when involved
 
-For the first round of core chapters, review is carried out by the DraCor Textbook editors and the DraCorOS team. For later case studies, the editorial team may invite additional reviewers from the DraCor community where appropriate.
+For the first release, each chapter requires at least one editorial review. Frank Fischer may provide a second review where time permits. Review delivery, author revision and release readiness are recorded separately in [Editorial Review and Release Tracking](Editorial-Review-and-Release-Tracking).
 
 The review template should cover at least the following aspects:
 
@@ -136,92 +126,7 @@ For more information on how revisions have been implemented on GitHub, see the [
 
 ## Editorial Guidelines
 
-### Language and Style
-
-- Use British English.
-- Use first person plural where appropriate, for example “we will”.
-- Follow standard title capitalisation rules (use [https://capitalizemytitle.com/](https://capitalizemytitle.com/) for reference).
-- Continue after a colon in lower case, unless the following word is a proper name.
-- Do not use the Oxford comma by default; use it only where it improves clarity.
-- Use italics for titles of plays, books, journals, and key terms.
-- Use quotation marks for article and chapter titles.
-- Use the Saxon genitive for humans, animals, institutions or in certain time expressions. Do not use the saxon genitive for objects. Thus, it is “the design of DraCor”, not “DraCor’s design”.
-- Use bold formatting sparingly, for example for important notes or UI labels.
-- Use “TEI/XML” rather than “XML/TEI”.
-
-### Terminology Conventions
-
-Maintain consistency with these approved spellings:
-
-- **front-end** (lowercase, with hyphen)
-- **(to) license** (verb) 
-- **the licence** (noun)
-- **corpus building** (lowercase, no hyphen)
-- **DraCor** (without article in most contexts; “the DraCor” when grammatically necessary)
-- **File extensions:** .txt, .json (lowercase with dot)
-- **TEI/XML** rather than XML/TEI
-- **e.g.** and **i.e.** without spaces
-- DraCor corpus names should be written out at first mention, followed by the abbreviation in parentheses where relevant. The abbreviation may then be used afterwards.
-- Use typographic quotation marks and apostrophes in prose: “...” (ALT+0147, ALT+0148); Shakespeare’s (ALT+0146). Use straight quotation marks and apostrophes in code.
-- Use a spaced en dash for parenthetical dashes: text – text (ALT+0150). Use it sparingly.
-
-*Note: A comprehensive terminology list is maintained in the GitHub Wiki under “Guidelines for Authors and Editors”*
-
-### Citation Style
-
-For citation punctuation and the Sphinx bibliographic configuration, see [Guidelines for Authors and Editors](Guidelines-for-Authors-and-Editors).
-
-- Use author-date citations in the text. Follow the [MyST citation syntax](https://mystmd.org/guide/citations).
-- Use footnotes only for additional explanations, not for regular bibliographic references.
-- Use [BibTeX](https://retorque.re/zotero-better-bibtex/citing/index.html) in the Zotero group library for reference management.
-- Each chapter should include only the references cited in that chapter.
-- “References” and “Further Reading and Resources” are separate sections: “References” contains cited works; “Further Reading and Resources” contains additional recommendations.
-- Use footnotes only for additional explanations, not for regular bibliographic references.
-- Format footnotes using standard Markdown/MyST syntax. Add the marker in the text and define the note with the same unique label: `Programmable corpora can be queried and processed automatically.[^programmable-note]` --> `[^programmable-note]: In this context, “programmable” means that the corpus can be accessed...`
-- Place footnote markers after punctuation.
-- Use meaningful and unique labels, for example [^tei-note], [^data-source], or [^glossary-sources].
-- Do not reuse the same footnote label for different notes.
-- Keep footnotes short and explanatory.
-- Do not use footnotes in headings.
-- If a footnote needs a bibliographic reference, use [MyST citation syntax](https://mystmd.org/guide/citations) inside the footnote.
-
-### Numbering and File Naming
-
-Chapter filenames use two-digit numbering, for example `04-front-end-navigating-dracor`.
-
-In prose, chapter references use regular numbering, for example “Chapter 4” rather than “Chapter 04”.
-
-Cross-references should include the chapter number and title where helpful, for example: “see Chapter 4, ‘Front-End: Navigating DraCor’”.
-
-Assessment filenames should follow the corresponding chapter filename as closely as possible and use a consistent suffix, for example `04-front-end-navigating-dracor-assessment.md`.
-
-### Images, Figures and Screenshots
-
-Figures should include meaningful alt text and captions.
-
-In Jupyter Book / MyST, the caption of a figure should be written inside the figure directive, after the options block. Do not use `caption:` inside the YAML/options block, because it may not be rendered.
-
-Use this format:
-
-```{figure} ../images/chapter-folder/example-image.png
----
-alt: "Short description of the image."
-width: 100%
----
-Caption text. Explain briefly what the figure shows and why it is relevant.
-```
-
-Avoid this format:
-
-```{figure} ../images/chapter-folder/example-image.png
----
-alt: "Short description of the image."
-caption: "Caption text."
-width: 100%
----
-```
-
-Captions should be concise, descriptive and useful for readers. Screenshots should be updated when the interface changes substantially.
+The [Guidelines for Authors and Editors](Guidelines-for-Authors-and-Editors) are the single reference for language, terminology, citations, footnotes, cross-references, filenames and figures.
 
 ## Development Phases
 
@@ -243,24 +148,26 @@ Captions should be concise, descriptive and useful for readers. Screenshots shou
 - Conduct open editorial review by the DraCor Textbook editors and DraCorOS team
 - Document authorship, contributor roles, AI use declarations, and review status for each chapter.
 
-### Phase 4 – Release Candidate & Feedback (November 2026)
-- Finalise draft textbook online (GitHub Pages)
-- Check alignment with [FAIR by Design](https://www.skills4eosc.eu/resources/fair-by-design-methodology)
-- Archive release on Zenodo with DOI
-- Circulate for external feedback and, where appropriate, invite reviewers from the DraCor community
-- Prepare for workshop/classroom presentation
-- Add to [SSH Open Marketplace](https://marketplace.sshopencloud.eu/)  
+### Phase 4 – Release Candidate and Final Feedback (November–December 2026)
 
-The current review and editorial deadline is 30 October 2026. See [Editorial Review and Release Tracking](Editorial-Review-and-Release-Tracking); this deadline does not establish a release date.
+- Finalise the six chapters, incorporating editorial reviews and updating data and screenshots.
+- Test the release candidate and review final feedback at the DraCor Jour fixe on 11 December.
+- Coordinate a citable Zenodo release and consistent citation metadata.
+- Record the API and front-end versions used in chapter 1.
+- Track dates, responsibilities and remaining checks in [Editorial Review and Release Tracking](Editorial-Review-and-Release-Tracking).
+
+Maintenance after DraCorOS is coordinated by the DraCor team through its Jour fixe. The detailed merge approval procedure and the possible archiving of the Wiki remain open.
 
 ## Deliverables
 
 1. **Jupyter Book site** with curated, pedagogically structured chapters
-2. **Standardised chapter template** for future additions
+2. **Standardised chapter template** for consistent chapter structure
 3. **DOI-backed, citable version** archived on Zenodo (v1.0, with versioning for future updates)
 4. **Adapted tutorials** for DARIAH Campus/SSH Marketplace *(optional)*
 
-## Glossary Development
+## Optional Glossary Development
+
+These earlier development ideas are outside the agreed release requirements. For the proposed alphabetical ordering of chapter glossaries, see the Guidelines.
 
 - Reuse existing glossaries: Battle of the Plays glossary, Julia J. Beine’s glossary
 - Consider developing a **SKOS vocabulary** for reuse scenarios
