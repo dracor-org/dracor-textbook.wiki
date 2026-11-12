@@ -1,3 +1,7 @@
+# Key Decisions Summary
+
+Last updated: **12 November 2026**.
+
 This page records the main editorial, organisational and technical decisions for the DraCor Textbook. Detailed implementation rules are documented in the Guidelines for Authors and Editors.
 
 ## Decided
@@ -18,9 +22,9 @@ This page records the main editorial, organisational and technical decisions for
 ### Publication Structure and Versioning
 
 - The publication is called **DraCor Textbook**, without a “Book 1” / “Book 2” division.
-- Case studies may be incorporated as future additions to the same resource or provided in a separated repository, possibly via a dedicated submission system. The decision depends on the publication strategies, especially on the clear assignment of a DOI to a specific DraCor Textbook version.
+- The Outlook and a second textbook were removed from the plan on 11 November 2026 because no resources remain. The current project does not commit to a case-study publication infrastructure.
 - Version 1.0 denotes the planned first release; development citations must use their actual version and date.
-- The agreed deadline for current review and editorial tasks is 30 October 2026. This is not a confirmed publication date.
+- The timetable agreed on 11 November runs from preparation for review on 13 November to final feedback on 11 December 2026. The latter is not a confirmed publication date.
 - Assignments and completion status are maintained in [Editorial Review and Release Tracking](Editorial-Review-and-Release-Tracking).
 
 ### Chapter Structure
@@ -43,7 +47,8 @@ This page records the main editorial, organisational and technical decisions for
 - The textbook uses an open editorial review model.
 - Review is not blind by default.
 - Core chapters are reviewed by the DraCor Textbook editors and the DraCorOS team.
-- Case studies may also involve reviewers from the wider DraCor community.
+- At least one editorial review is required per chapter for the first release (11 November 2026).
+- Frank Fischer may provide a second review where time permits; this is not a universal release requirement.
 
 ### Teams
 
@@ -59,9 +64,35 @@ This page records the main editorial, organisational and technical decisions for
 - References are managed with [BibTeX](https://retorque.re/zotero-better-bibtex/citing/index.html).
 - Each chapter bibliography should show only works cited in that chapter.
 - Chapter filenames use two-digit numbering.
-- In prose, use regular chapter numbering, for example “Chapter 3”.
+- In prose, use regular chapter numbering, for example “chapter 3”.
 
 ### Licence
 
 - CC BY 4.0 is recommended.
 - The licence statement and link should be included in the publication metadata and citation information.
+
+
+## Agreements of 11 November 2026
+
+- The DraCor team coordinates maintenance through the DraCor Jour fixe after DraCorOS. Continuity rests on team members with permanent positions; other participation is voluntary.
+- Chapter 1 should identify the API and front-end versions used for the Zenodo release.
+- Further Reading and Resources is written in prose; introductory usage notes are removed.
+- Work titles use italics; key terms and emphasis use bold.
+- “chapter” and “section” are lower case in running-text cross-references.
+
+## Editorial Clarifications of 12 November 2026
+
+- Use “data frame” in prose, `DataFrame` for the code class, “dataset” and lower-case “programmable corpora” without quotation marks.
+- Distinguish format names (XML, JSON, CSV, TEI/XML) from file extensions (`.xml`, `.json`, `.csv`).
+- At first mention, cross-references include the chapter number, full title and link; later mentions may use the number alone.
+- Collect footnote definitions in section **14. Footnotes**.
+- Use alphabetical ordering of chapter glossaries.
+
+## Open Questions
+
+- The detailed procedure for reviewing and approving merges after DraCorOS.
+- Whether and how to archive the Wiki; no decision to freeze it or package a snapshot has been made.
+- The exact policy for future Zenodo editions.
+- Final publication timing after the release candidate tests and feedback.
+
+See [Editorial Review and Release Tracking](Editorial-Review-and-Release-Tracking) for implementation status and dates and [Guidelines for Authors and Editors](Guidelines-for-Authors-and-Editors) for the detailed conventions.
