@@ -1,6 +1,6 @@
 # Key Decisions Summary
 
-Last updated: **12 November 2026**.
+Last updated: **16 November 2026**.
 
 This page records the main editorial, organisational and technical decisions for the DraCor Textbook. Detailed implementation rules are documented in the Guidelines for Authors and Editors.
 
@@ -64,12 +64,11 @@ This page records the main editorial, organisational and technical decisions for
 - References are managed with [BibTeX](https://retorque.re/zotero-better-bibtex/citing/index.html).
 - Each chapter bibliography should show only works cited in that chapter.
 - Chapter filenames use two-digit numbering.
-- In prose, use regular chapter numbering, for example “chapter 3”.
+- In prose, use regular chapter numbering, for example “Chapter 3”.
 
 ### Licence
 
-- CC BY 4.0 is recommended.
-- The licence statement and link should be included in the publication metadata and citation information.
+- All chapters use `license: "CC BY 4.0"` in their YAML metadata, including Chapters 2 and 3. Remove the separate `licence link` field.
 
 
 ## Agreements of 11 November 2026
@@ -78,15 +77,21 @@ This page records the main editorial, organisational and technical decisions for
 - Chapter 1 should identify the API and front-end versions used for the Zenodo release.
 - Further Reading and Resources is written in prose; introductory usage notes are removed.
 - Work titles use italics; key terms and emphasis use bold.
-- “chapter” and “section” are lower case in running-text cross-references.
+- “chapter” and “section” were agreed in lower case in running-text cross-references; the “chapter” convention was superseded on 16 November 2026 (see below).
 
 ## Editorial Clarifications of 12 November 2026
 
-- Use “data frame” in prose, `DataFrame` for the code class, “dataset” and lower-case “programmable corpora” without quotation marks.
+- Use “data frame” in prose, `DataFrame` for the code class, “dataset” and, at that time, lower-case “programmable corpora” without quotation marks (superseded on 16 November 2026; see below).
 - Distinguish format names (XML, JSON, CSV, TEI/XML) from file extensions (`.xml`, `.json`, `.csv`).
 - At first mention, cross-references include the chapter number, full title and link; later mentions may use the number alone.
 - Collect footnote definitions in section **14. Footnotes**.
 - Use alphabetical ordering of chapter glossaries.
+
+## Editorial Updates of 16 November 2026
+
+- Use **Programmable Corpora**, with both words capitalised and without quotation marks.
+- Keep `license: "CC BY 4.0"` in all chapter metadata; restore the key `license` in Chapters 2 and 3 and remove the separate `licence link` field.
+- At first mention within a chapter, use “Chapter X, Title” and link the full reference to the relevant chapter. Later mentions use simply “Chapter X”. Retain lower-case “section” in running-text cross-references.
 
 ## Open Questions
 
