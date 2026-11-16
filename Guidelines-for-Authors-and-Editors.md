@@ -1,6 +1,6 @@
 # Guidelines for Authors and Editors
 
-Last updated: **12 November 2026**.
+Last updated: **16 November 2026**.
 
 These guidelines define the main editorial, stylistic, and technical conventions for the DraCor Textbook. They are intended for chapter authors, editors, reviewers, and contributors.
 
@@ -25,7 +25,7 @@ These guidelines define the main editorial, stylistic, and technical conventions
 Use author-date citations generated from the shared `references.bib`, rather than displaying citation keys as reader-facing labels.
 
 - Use a narrative citation when the author forms part of the sentence: `{cite:t}` followed by the citation key in backticks. Expected output: “Fischer et al. (2019) describe …”.
-- Use a parenthetical citation when the reference supports a statement: `{cite:p}` followed by the citation key in backticks. Expected output: “… programmable corpora (Fischer et al., 2019).”.
+- Use a parenthetical citation when the reference supports a statement: `{cite:p}` followed by the citation key in backticks. Expected output: “… Programmable Corpora (Fischer et al., 2019).”.
 - Do not add manual parentheses around a parenthetical citation: the citation renderer supplies them.
 - Place sentence-final punctuation after the citation. Keep punctuation required by the sentence outside the citation markup.
 - Check the rendered chapter after editing citations, including punctuation, multiple references and citations in footnotes.
@@ -69,7 +69,7 @@ Maintain consistency with these approved spellings:
 - **Format names**: XML, JSON and CSV; use TEI/XML for TEI encoded in XML. Distinguish these names from file extensions.
 - **data frame** in prose; `DataFrame` when referring to the code class.
 - **dataset**: one word.
-- **programmable corpora**: lower case, without quotation marks.
+- **Programmable Corpora**: capitalise both words and do not use quotation marks.
 - **File extensions**: `.txt`, `.json`, `.xml`, `.csv`, `.ipynb` in lower case and with a dot
 - **e.g.** and **i.e.**: without spaces between letters
 - **GitHub**, **Jupyter Book**, **Jupyter Notebook**, **Python**, **R**, **API**, **OER**, **FAIR**
@@ -91,7 +91,7 @@ Example:
 
 - Write **Further Reading and Resources** in prose, explaining the relevance of the recommended resources. Keep it separate from **References**, which lists works cited in the chapter.
 - Remove the introductory “How to use this chapter” note, if existing. Preserve necessary information in **Overview**, **Requirements and Competences** or **Teaching Notes**, as appropriate.
-- Use **Licence** in chapter metadata and provide the licence statement and link.
+- Use exactly `license: "CC BY 4.0"` in the YAML metadata of every chapter. Use the key `license`; do not use a separate `licence link` field. In prose, retain the British English noun “licence”.
 - Collect footnote definitions in **14. Footnotes**, after **References**.
 - **Proposed convention:** sort chapter glossaries alphabetically. Antonio proposed this on 12 November 2026; collective confirmation remains pending in [#35](https://github.com/dracor-org/dracor-textbook/issues/35).
 
@@ -99,13 +99,15 @@ Example:
 
 The meeting of 11 November 2026 confirmed prose for Further Reading, removal of the introductory usage note, italics for work titles, bold for key terms and emphasis, and lower-case “chapter” and “section” in cross-references ([#36](https://github.com/dracor-org/dracor-textbook/issues/36), [#37](https://github.com/dracor-org/dracor-textbook/issues/37), [#41](https://github.com/dracor-org/dracor-textbook/issues/41), [#42](https://github.com/dracor-org/dracor-textbook/issues/42)).
 
+The editorial update of 16 November 2026 supersedes the earlier lower-case “chapter” convention: use “Chapter” in chapter cross-references. It also specifies **Programmable Corpora** and the metadata entry `license: "CC BY 4.0"` without a separate `licence link` field.
+
 ## Numbering and File Naming
 
 Chapter filenames use two-digit numbering, for example `04-front-end-navigating-dracor`.
 
-In prose, chapter references use regular numbering, for example “chapter 4” rather than “chapter 04”.
+In prose, chapter references use regular numbering, for example “Chapter 4” rather than “Chapter 04”.
 
-At first mention, give the chapter number, full title and hyperlink, for example: “chapter 4, *Front-end: Navigating DraCor*”. Later references may use the number alone, for example “chapter 4”. Use lower-case “chapter” and “section” in running-text cross-references.
+At first mention within a chapter, use “Chapter X, Title” and link the full reference to the relevant chapter. Later mentions use simply “Chapter X”, without repeating the title. Capitalise “Chapter”; retain lower-case “section” in running-text cross-references.
 
 Assessment filenames should follow the corresponding chapter filename as closely as possible and use a consistent suffix, for example `04-front-end-navigating-dracor-assessment.md`.
 
