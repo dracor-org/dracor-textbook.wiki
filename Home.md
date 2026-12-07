@@ -1,13 +1,11 @@
 # DraCor Textbook Wiki
 
-This Wiki documents the scope, editorial conventions, decisions and development of the **DraCor Textbook**.
+This wiki is for people who write, review and maintain the [DraCor Textbook](https://textbook.dracor.org/).
 
-## Wiki Pages
-
-- [Main Documentation](DraCor-Textbook-Wiki): scope, six-chapter structure and general workflow.
-- [Guidelines for Authors and Editors](Guidelines-for-Authors-and-Editors): the central stylesheet and implementation conventions.
-- [Key Decisions Summary](Key-Decisions-Summary): agreed decisions, dated editorial clarifications and open questions.
-- [Editorial Review and Release Tracking](Editorial-Review-and-Release-Tracking): chapter status, release timetable and maintenance arrangements.
-- [Open Educational Resource (OER) Guidelines](Open-Educational-Resource-(OER)-Guidelines): OER guidance.
-
-The November–December 2026 timetable ends with final feedback on 11 December; a publication date has not been confirmed. Whether and how to archive the Wiki remains an open question.
+| If you want to … | Start here |
+| --- | --- |
+| Plan a chapter or understand how it fits into the book | [Scope and chapter structure](DraCor-Textbook-Wiki) |
+| Edit prose, examples, figures or references | [Guidelines for Authors and Editors](Guidelines-for-Authors-and-Editors) |
+| Understand the editorial decisions behind the book | [Key Decisions Summary](Key-Decisions-Summary) |
+| Check chapter reviews, release status or maintenance responsibilities | [Editorial Review and Release Tracking](Editorial-Review-and-Release-Tracking) |
+| Cite, adapt or share the Textbook | [OER Guidelines](Open-Educational-Resource-(OER)-Guidelines) |
