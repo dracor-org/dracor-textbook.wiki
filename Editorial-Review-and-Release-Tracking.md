@@ -10,7 +10,7 @@ The status and reviewer names below follow the chapter headers. The linked chang
 
 | Chapter | Recorded status | Reviewers | Revision evidence |
 | --- | --- | --- | --- |
-| 1. Preface | Reviewed | Frank Fischer, Julia Jennifer Beine, Ingo Börner | [PR #90](https://github.com/dracor-org/dracor-textbook/pull/90), [PR #113](https://github.com/dracor-org/dracor-textbook/pull/113) |
+| 1. Preface | Revised | Frank Fischer, Julia Jennifer Beine, Ingo Börner | [PR #90](https://github.com/dracor-org/dracor-textbook/pull/90), [PR #113](https://github.com/dracor-org/dracor-textbook/pull/113) |
 | 2. Corpus Building | Revised | Antonio Rojas Castro, Frank Fischer | [PR #64](https://github.com/dracor-org/dracor-textbook/pull/64), [PR #82](https://github.com/dracor-org/dracor-textbook/pull/82) |
 | 3. TEI Encoding | Revised | Antonio Rojas Castro, Frank Fischer | [PR #65](https://github.com/dracor-org/dracor-textbook/pull/65), [PR #83](https://github.com/dracor-org/dracor-textbook/pull/83) |
 | 4. Front-end | Revised | Julia Jennifer Beine, Frank Fischer | [PR #44](https://github.com/dracor-org/dracor-textbook/pull/44), [PR #71](https://github.com/dracor-org/dracor-textbook/pull/71), [PR #93](https://github.com/dracor-org/dracor-textbook/pull/93) |
