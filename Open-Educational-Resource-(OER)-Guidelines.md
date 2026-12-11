@@ -12,4 +12,4 @@ Use the [Textbook website](https://textbook.dracor.org/) for reading and teachin
 
 ## DARIAH-Campus
 
-Antonio Rojas Castro will propose the whole Textbook as one external training resource after the final 1.0 release and its DOI are available. The learning material remains on the Textbook website. Track the proposal in [issue #66](https://github.com/dracor-org/dracor-textbook/issues/66).
+Antonio Rojas Castro submitted the whole Textbook as one external training resource after the final 1.0 release. The learning material remains on the Textbook website. Track the proposal in [issue #66](https://github.com/dracor-org/dracor-textbook/issues/66).
